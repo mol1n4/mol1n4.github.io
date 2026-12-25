@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Cuando tengáis dominio, quitad el "#" y poned la dirección real:
-# Sitemap: https://www.TUDOMINIO.es/sitemap.xml
+Sitemap: https://www.soledadlaalgaba.es/sitemap.xml
