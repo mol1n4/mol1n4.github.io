@@ -316,6 +316,8 @@ html.js .rev.visto { opacity: 1; transform: none; }
   .tile__nombre { font-size: clamp(.9rem, 5.6cqw, 1.05rem); }
 }
 @media (min-width: 981px) {
+  body[data-pagina="inicio"] .lugar { margin-top: 22px; }
+  body[data-pagina="inicio"] .solo-inicio { margin-top: 26px; }
   .hero { padding-top: 30px; }
   .escudo { margin-bottom: 22px; }
   body:not([data-pagina="inicio"]) .hero { padding-bottom: 20px; }
