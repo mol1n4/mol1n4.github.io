@@ -26,11 +26,11 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" href="/fonts/cinzel-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/css/estilos.css?v=20261225">
-  <link rel="stylesheet" href="/css/alta.css?v=20261225">
+  <link rel="stylesheet" href="/css/estilos.css?v=20261226">
+  <link rel="stylesheet" href="/css/alta.css?v=20261226">
   <script>(function(d){d.classList.add('js');try{if(sessionStorage.getItem('apertura'))d.classList.add('sin-apertura')}catch(e){}})(document.documentElement)</script>
-  <script src="/js/app.js?v=20261225" defer></script>
-  <script src="/js/alta.js?v=20261225" defer></script>
+  <script src="/js/app.js?v=20261226" defer></script>
+  <script src="/js/alta.js?v=20261226" defer></script>
 </head>
 <body data-pagina="hazte-hermano">
   <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -85,7 +85,6 @@
         <div class="alta__intro">
           <p>Inicie su solicitud de alta como hermano o hermana rellenando el formulario, sin imprimir nada, y su solicitud llegará directamente a Secretaría.</p>
           <p>La cuota de inscripción es de <strong data-cuota="inscripcion"></strong> y la cuota de hermano, de <strong><span data-cuota="anual"></span> al año</strong>.</p>
-          <p>Tenga a mano su DNI, el IBAN de la cuenta y la fe de bautismo (vale una foto o un PDF).</p>
           <p>Si prefiere hacerlo en papel, <a href="/docs/solicitud-alta-hermano.pdf" download data-pdf>descargue la solicitud en PDF</a> y entréguela en la Hermandad junto con la fe de bautismo.</p>
         </div>
 
@@ -95,7 +94,7 @@
           <p class="paso-txt"><span id="pasoNombre">Paso 1 de 4</span><span id="pasoResto">menos de 5 min</span></p>
 
           <section data-paso="1" aria-labelledby="t1">
-            <h2 id="t1" tabindex="-1">Sus datos</h2>
+            <h2 id="t1" class="solo-lectores" tabindex="-1">Sus datos</h2>
             <div class="campo" data-req data-v="texto"><label for="nombre">Nombre y apellidos</label><input id="nombre" name="nombre" type="text" autocomplete="name"><p class="error" role="alert"></p></div>
             <div class="fila fila--2">
               <div class="campo" data-req data-v="dni"><label for="dni">DNI o NIE</label><input id="dni" name="dni" type="text" autocomplete="off" autocapitalize="characters" maxlength="9" placeholder="12345678Z"><p class="error" role="alert"></p></div>

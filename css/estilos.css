@@ -163,10 +163,11 @@ body::before {
   .nav, .portal-enlace { display: none; }
   .menu-btn { display: block; }
   .casa-btn { display: flex; }
-  .marca-movil { display: flex; gap: 14px; padding: 4px 0; }
-  .marca-movil img { height: 52px; width: auto; }
+  .marca-movil { display: flex; flex: 1 1 auto; min-width: 0; gap: 0; padding: 4px 0; }
+  .marca-movil img { height: 52px; width: auto; flex: none; }
+  .marca-movil__texto { flex: 1 1 auto; align-items: center; }
   .marca-movil__1 { font-size: min(1.28rem, 4.8vw); margin-bottom: 7px; }
-  .marca-movil__2 { font-size: min(1.56rem, 5.7vw); letter-spacing: .26em; }
+  .marca-movil__2 { font-size: min(1.56rem, 5.7vw); letter-spacing: .26em; padding-left: .26em; }
   .menu__pie .menu__paz { max-width: none; margin: 22px 0 26px; padding-left: .32em; }
   .menu__pie p:not(.menu__paz) { max-width: none; white-space: nowrap; font-size: min(1.02rem, 4.1vw); }
 

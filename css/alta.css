@@ -115,3 +115,8 @@ fieldset { min-width: 0; margin: 0; padding: 0; border: 0; }
 .marcar-todo { margin: 8px 0 14px; }
 .pagina .error.error--envio { display: block; margin-top: 16px; text-align: center; color: #d8a79b; }
 .pagina .error.error--envio[hidden] { display: none; }
+
+.solo-lectores { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+@media (min-width: 981px) {
+  .alta { max-width: none; }
+}
