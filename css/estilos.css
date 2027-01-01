@@ -188,7 +188,7 @@ body::before {
   background: radial-gradient(ellipse 52% 46% at 50% 26%, rgba(179, 155, 94, .085), rgba(179, 155, 94, 0) 70%);
   pointer-events: none;
 }
-.escudo { display: block; width: 232px; height: auto; aspect-ratio: 1.056 / 1; margin: 0 auto 30px; }
+.escudo { display: block; width: 232px; height: auto; aspect-ratio: 1000 / 1056; margin: 0 auto 30px; }
 .titulo-web {
   margin: 0; padding-left: .14em;
   font-family: var(--titulo); font-weight: 500;
