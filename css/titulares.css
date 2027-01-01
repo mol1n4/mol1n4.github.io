@@ -44,3 +44,4 @@
 .tile--resu { aspect-ratio: 720 / 1153; }
 .ficha--ancho { grid-template-columns: minmax(0, 1fr); gap: 20px; }
 .ficha--ancho .ficha__img { width: 100%; max-width: 560px; margin: 0 auto; }
+.figura::after, .ficha__img::after { display: none; }

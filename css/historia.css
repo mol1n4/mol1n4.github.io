@@ -25,7 +25,6 @@
 /* Cronología: línea fina y discreta */
 .crono { max-width: 880px; margin: clamp(30px, 5vw, 48px) auto clamp(40px, 6vw, 64px); }
 .crono__cab { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 0 0 6px; }
-.crono__tit { margin: 0; font-family: var(--versal); font-weight: 500; font-size: .95rem; letter-spacing: .24em; text-transform: uppercase; color: var(--gris-suave); }
 .crono__ctl { display: flex; gap: 2px; }
 .crono__btn {
   display: grid; place-items: center; width: 40px; height: 40px; padding: 0;
@@ -191,3 +190,5 @@ html.js .hrev.hvisto { opacity: 1; transform: none; }
 .tile--resu { aspect-ratio: 720 / 1153; }
 .figuras--ancho { grid-template-columns: minmax(0, 460px); }
 @media (max-width: 720px) { .figuras--ancho { grid-template-columns: minmax(0, 1fr); } }
+.crono__cab { justify-content: flex-end; }
+.figura::after, .ficha__img::after { display: none; }

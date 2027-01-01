@@ -24,6 +24,29 @@
 
   if (doc.body.getAttribute('data-pagina') !== 'inicio') return;
 
+
+  /* Inicio móvil: aire uniforme (barra, texto, fotos) y primera pantalla hasta la Soledad */
+  function aire() {
+    var root = doc.documentElement, hero = $('.hero'), tiles = $('.tiles');
+    if (!hero || !tiles || !hero.offsetParent) return;
+    root.style.removeProperty('--g'); root.style.removeProperty('--w');
+    if (window.innerWidth > 980) return;
+    root.style.setProperty('--g', '0px');
+    var barra = ($('.barra') || {}).offsetHeight || 70, texto = hero.offsetHeight;
+    var H = window.innerHeight, ancho = Math.min(360, (tiles.parentNode.clientWidth || 404) - 44);
+    var G = 26, libre = H - barra - texto - 3 * G;
+    var w = Math.max(230, Math.min(ancho, Math.floor(libre * 3 / 4)));
+    var foto = Math.round(w * 4 / 3);
+    G = Math.round((H - barra - texto - foto) / 3);
+    G = Math.max(18, Math.min(G, 48));
+    root.style.setProperty('--g', G + 'px'); root.style.setProperty('--w', w + 'px');
+  }
+  window.__aire = aire;
+  aire();
+  window.addEventListener('load', aire);
+  window.addEventListener('resize', aire);
+  window.addEventListener('orientationchange', aire);
+
   var reducido = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   var listo = false, io = null;
 
