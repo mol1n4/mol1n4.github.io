@@ -6,7 +6,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-pFnpt7PWisGe4aiibjYiFheH7JLq6PEgms+6d9dP/Yc='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Historia · Hermandad de la Soledad</title>
-  <meta name="description" content="Historia de la Hermandad de la Soledad de La Algaba: orígenes, sede, titulación y salidas procesionales.">
+  <meta name="description" content="Historia de la Hermandad de la Soledad de La Algaba: cronología, orígenes, sede, titulación y cultos, a partir del estudio de César Gutiérrez Moya.">
   <meta name="theme-color" content="#080808">
   <meta name="color-scheme" content="dark">
   <link rel="canonical" href="https://www.soledadlaalgaba.es/historia/">
@@ -17,7 +17,7 @@
   <meta property="og:locale" content="es_ES">
   <meta property="og:site_name" content="Hermandad de la Soledad · La Algaba">
   <meta property="og:title" content="Historia · Hermandad de la Soledad">
-  <meta property="og:description" content="Historia de la Hermandad de la Soledad de La Algaba: orígenes, sede, titulación y salidas procesionales.">
+  <meta property="og:description" content="Historia de la Hermandad de la Soledad de La Algaba: cronología, orígenes, sede, titulación y cultos, a partir del estudio de César Gutiérrez Moya.">
   <meta property="og:url" content="https://www.soledadlaalgaba.es/historia/">
   <meta property="og:image" content="https://www.soledadlaalgaba.es/og-image.jpg">
   <meta property="og:image:width" content="1200">
@@ -27,8 +27,10 @@
   <link rel="preload" href="/fonts/cinzel-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/estilos.css?v=20261228">
+  <link rel="stylesheet" href="/css/historia.css?v=20270101">
   <script>(function(d){d.classList.add('js');try{if(sessionStorage.getItem('apertura'))d.classList.add('sin-apertura')}catch(e){}})(document.documentElement)</script>
   <script src="/js/app.js?v=20261228" defer></script>
+  <script src="/js/historia.js?v=20270101" defer></script>
 </head>
 <body data-pagina="historia">
   <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -77,23 +79,415 @@
   </div>
 
   <main id="contenido">
-    <article class="pagina">
-      <h1>Historia</h1>
-      <h2>Orígenes</h2>
-      <p>El origen de la Hermandad no está documentado. Los primeros documentos conocidos son de 1586 y hablan de la Hermandad del Espíritu Santo y Soledad de la Madre de Dios.</p>
+    <article class="historia" data-historia>
+      <header class="historia__cab">
+        <h1>Historia</h1>
+        <p class="lede">Lo que sabemos de la Hermandad, ordenado en el tiempo: desde una antigua tradición hasta su vida actual en la parroquia.</p>
+      </header>
 
-      <h2>Del convento a la parroquia</h2>
-      <p>En 1586 la Hermandad mantenía un pleito con la parroquia por haber trasladado su sede al monasterio de los franciscanos angelinos. Su sede estuvo ligada al convento hasta 1856, año en que se trasladó a la parroquia de Nuestra Señora de las Nieves.</p>
+      <nav class="crono" aria-label="Cronología">
+        <div class="crono__cab">
+          <h2 class="crono__tit">Cronología</h2>
+          <div class="crono__ctl">
+            <button type="button" class="crono__btn" data-crono="prev" aria-label="Hechos anteriores"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7"/></svg></button>
+            <button type="button" class="crono__btn" data-crono="next" aria-label="Hechos siguientes"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7"/></svg></button>
+          </div>
+        </div>
+        <ol class="crono__lista" tabindex="-1">
+          <li class="crono__item"><a href="#e-1247"><span class="crono__anio">1247</span><span class="crono__txt">La leyenda de la higuera</span></a></li>
+          <li class="crono__item"><a href="#e-xvi"><span class="crono__anio"><small>Mediados del</small>s. XVI</span><span class="crono__txt">Una fundación sin documentar</span></a></li>
+          <li class="crono__item"><a href="#e-1565"><span class="crono__anio">1565</span><span class="crono__txt">Primera noticia escrita</span></a></li>
+          <li class="crono__item"><a href="#e-1586"><span class="crono__anio">1586</span><span class="crono__txt">Espíritu Santo y Soledad de la Madre de Dios</span></a></li>
+          <li class="crono__item"><a href="#e-1620"><span class="crono__anio"><small>Década de</small>1620</span><span class="crono__txt">Riadas y vuelta a la parroquia</span></a></li>
+          <li class="crono__item"><a href="#e-xvii-res"><span class="crono__anio"><small>Primera mitad del</small>s. XVII</span><span class="crono__txt">Llega el Señor Resucitado</span></a></li>
+          <li class="crono__item"><a href="#e-1761"><span class="crono__anio">1761</span><span class="crono__txt">Nuevas Reglas</span></a></li>
+          <li class="crono__item"><a href="#e-xix-fra"><span class="crono__anio"><small>Principios del</small>s. XIX</span><span class="crono__txt">La francesada</span></a></li>
+          <li class="crono__item"><a href="#e-1849"><span class="crono__anio">1849</span><span class="crono__txt">Sevilla pide la imagen de la Soledad</span></a></li>
+          <li class="crono__item"><a href="#e-1854"><span class="crono__anio">1854</span><span class="crono__txt">84 hombres y 17 mujeres</span></a></li>
+          <li class="crono__item"><a href="#e-1856"><span class="crono__anio">1856</span><span class="crono__txt">Traslado a la parroquia</span></a></li>
+          <li class="crono__item"><a href="#e-1947"><span class="crono__anio"><small>En torno a</small>1947</span><span class="crono__txt">La capilla</span></a></li>
+          <li class="crono__item"><a href="#e-1970"><span class="crono__anio"><small>Desde la década de</small>1970</span><span class="crono__txt">El resurgir</span></a></li>
+          <li class="crono__item"><a href="#e-hoy"><span class="crono__anio"><small>Según el artículo de</small>2021</span><span class="crono__txt">Salidas y cultos</span></a></li>
+        </ol>
+      </nav>
 
-      <h2>Su titulación</h2>
-      <p>En la primera mitad del siglo XVII la Hermandad incorporó la imagen del Señor Resucitado. A finales de ese siglo añadió a su título el del Santo Entierro de Cristo, de modo que a comienzos del XVIII aparece ya con él y sin el del Espíritu Santo. En 1761 redactó unas nuevas Reglas, al haber perdido las del siglo XVI.</p>
+      <div class="historia__cuerpo">
 
-      <h2>Capilla y salidas procesionales</h2>
-      <p>Hacia 1947 construyó su capilla en la parroquia, desde donde realiza sus dos salidas procesionales: la tarde del Viernes Santo y el Domingo de Resurrección.</p>
+        <div class="historia__textos">
 
-      <h2>Formación y banda</h2>
-      <p>La Hermandad cuenta con un taller de bordado en oro, un taller de flores de cera y una escuela de música, que sirve de base a su banda, la Banda de la Soledad.</p>
-      <a class="volver" href="/">← Volver al inicio</a>
+          <!-- I · ORÍGENES -->
+          <section class="epoca" id="orig" aria-labelledby="h-orig">
+            <header class="epoca__cab hrev">
+              <span class="epoca__num" aria-hidden="true">I</span>
+              <h2 id="h-orig">Orígenes</h2>
+              <p class="epoca__sub">Una leyenda y una fundación sin documentar</p>
+            </header>
+
+            <div class="hecho hecho--trad hrev" id="e-1247">
+              <div class="fecha"><small>Según la leyenda</small><b>1247</b></div>
+              <div class="hecho__cuerpo">
+                <h3>La leyenda de la higuera <span class="sello sello--trad">Tradición</span></h3>
+                <div class="leyenda">
+                  <div>
+                    <p>El culto a la Virgen de la Soledad se relaciona, de un modo totalmente legendario, con la conquista del pueblo en 1247 por las tropas castellano-leonesas de Fernando III.</p>
+                    <p>Cuenta la leyenda que un soldado castellano iba a matar a una madre y a su hijo, enfermo de tercianas: cristianos, pero vecinos de La Algaba. Entonces se les apareció, sobre la higuera a cuya sombra se cobijaban, la Virgen de la Soledad con su Hijo muerto en el regazo. Ante la visión, el soldado desistió y los dos se salvaron.</p>
+                    <p>De este relato, siempre dentro de la tradición y sin pruebas escritas, habría nacido en el pueblo la devoción a la Soledad de la Santísima Virgen.</p>
+                  </div>
+                  <figure class="tile figura">
+<img src="/img/soledad.webp" width="600" height="800" alt="Nuestra Señora de la Soledad" loading="lazy" decoding="async" draggable="false">
+<figcaption class="tile__pie"><span class="tile__nombre">Nuestra Señora de la Soledad</span></figcaption>
+</figure>
+                </div>
+              </div>
+            </div>
+
+            <div class="hecho hecho--autor hrev" id="e-xvi">
+              <div class="fecha"><small>Mediados del</small><b>s. XVI</b></div>
+              <div class="hecho__cuerpo">
+                <h3>Una fundación sin documentar <span class="sello sello--autor">Según César</span></h3>
+                <p>El origen de la Hermandad no está documentado. Lo más probable es que se fundara hacia mediados del siglo XVI, como otras muchas que echaban a andar en Sevilla y en los pueblos cercanos: unas nacidas ya como hermandades de sangre y otras transformadas de hermandades de luz en hermandades de sangre.</p>
+                <p>La imagen que reunía a los cofrades era la Virgen de la Soledad.</p>
+              </div>
+            </div>
+          </section>
+
+          <!-- II · SIGLO XVI -->
+          <section class="epoca" id="xvi" aria-labelledby="h-xvi">
+            <header class="epoca__cab hrev">
+              <span class="epoca__num" aria-hidden="true">II</span>
+              <h2 id="h-xvi">Siglo XVI</h2>
+              <p class="epoca__sub">Las primeras noticias escritas</p>
+            </header>
+
+            <div class="hecho hecho--doc hrev" id="e-1565">
+              <div class="fecha"><small>Año</small><b>1565</b></div>
+              <div class="hecho__cuerpo">
+                <h3>Primera noticia escrita <span class="sello sello--doc">Documento</span></h3>
+                <p>Los primeros datos escritos que se conservan nos llevan a 1565. El cura párroco de la villa anota en el libro de fábrica la entrada de <strong>ocho reales</strong> por los derechos parroquiales de dos cofradías que habían salido en la Semana Santa de ese año.</p>
+                <p>Son las dos hermandades de penitencia que aparecen en la documentación de la época: la de Nuestra Señora de la Soledad —citada entonces como hermandad de la Soledad de la Madre de Dios— y la de la Santísima Vera Cruz.</p>
+                <details class="nota">
+                  <summary>Las demás hermandades del pueblo</summary>
+                  <p>En esos años existían también las del Santísimo Sacramento y la de Santa María, ambas con numerosas propiedades y las de mayor riqueza material. Les seguían las de Ánimas del Purgatorio, Virgen de la Caridad, San Bartolomé, San Pedro y San Sebastián. Algo posteriores son las del Dulce Nombre de Jesús y la de Santa Marta, esta última ya a comienzos del siglo XVII, una vez sorteada como patrona en 1600.</p>
+                </details>
+              </div>
+            </div>
+
+            <div class="hecho hecho--doc hrev" id="e-1586">
+              <div class="fecha"><small>Año</small><b>1586</b></div>
+              <div class="hecho__cuerpo">
+                <h3>Hermandad del Espíritu Santo y Soledad de la Madre de Dios <span class="sello sello--doc">Documento</span></h3>
+                <p>Vuelve a haber documentación, ahora más amplia y precisa, sobre la Virgen de la Soledad y la hermandad que agrupa a sus devotos. Se titula <strong>Hermandad del Espíritu Santo y Soledad de la Madre de Dios</strong> y está establecida en la antigua iglesia prioral de Santa María la Blanca, que ya entonces se nombraba parroquia.</p>
+                <details class="nota">
+                  <summary>El priorato de Santa María la Blanca</summary>
+                  <p>El priorato se estableció en los primeros años de la conquista cristiana. El rey se reservó la provisión de sus cargos y parte de sus rentas, que el emperador Carlos V empleó en continuar las obras de la Capilla Real de la Catedral de Sevilla.</p>
+                </details>
+              </div>
+            </div>
+
+            <div class="hecho hecho--doc hrev" id="e-1586p">
+              <div class="fecha"><small>Ese mismo año</small><b>1586</b></div>
+              <div class="hecho__cuerpo">
+                <h3>Un pleito con la parroquia <span class="sello sello--doc">Documento</span></h3>
+                <p>La hermandad litiga con la parroquia por haber cambiado su sede al monasterio de los franciscanos de la Provincia de los Ángeles, fundado poco antes por los marqueses y todavía sin bendecir. Los cofrades tenían prisa por dejar la parroquia y ahorrarse así los derechos por las salidas procesionales.</p>
+              </div>
+            </div>
+
+            <div class="hecho hecho--doc hrev" id="e-1587">
+              <div class="fecha"><small>1 de julio de</small><b>1587</b></div>
+              <div class="hecho__cuerpo">
+                <h3>Misas a la Virgen de la Soledad <span class="sello sello--doc">Documento</span></h3>
+                <p>Juana Díaz, mujer de Diego García Giraldo, dispone en su testamento cuatro misas: al ángel de la guarda, a Nuestra Señora del Rosario, a Nuestra Señora de la Soledad y a San Francisco. Es la primera persona que consta ofreciendo una misa a la Virgen de la Soledad.</p>
+              </div>
+            </div>
+
+            <div class="hecho hrev" id="e-1586h">
+              <div class="fecha"><small>En</small><b>1586</b></div>
+              <div class="hecho__cuerpo">
+                <h3>Quiénes eran los hermanos</h3>
+                <div class="cifras">
+                  <p class="cifra"><b>Unos 80</b><span>hermanos</span></p>
+                  <p class="cifra"><b>2 salidas</b><span>Viernes Santo por la tarde, con procesión de disciplina, y domingo de Pentecostés</span></p>
+                </div>
+                <p>Era una hermandad de sangre. Salía también el domingo de Pentecostés porque la primera advocación de su título era el Espíritu Santo.</p>
+                <p>Curiosamente, reunía a la mayoría de los moriscos de La Algaba, expulsados del Reino de Granada tras la rebelión de Las Alpujarras, en 1570, y procedentes sobre todo de la zona de Vélez-Málaga: Cútar, Benamargosa, Benamocarra, Cómpeta, Comares… Convivían así, en una misma hermandad, los últimos de la escala social —los moriscos, recién llegados al pueblo— y la élite, como Baltasar de Heredia, hijo de Pedro de Heredia, jurado de Sevilla y una de las personas más ricas de La Algaba.</p>
+                <p>Tenía reglas de gobierno aprobadas por el provisor del arzobispado, Íñigo de Lesiñana. En el pleito, los testigos —en su mayoría moriscos— dicen conocer la hermandad desde diez u once años antes, es decir, desde su llegada al pueblo.</p>
+              </div>
+            </div>
+          </section>
+
+          <!-- III · SIGLO XVII -->
+          <section class="epoca" id="xvii" aria-labelledby="h-xvii">
+            <header class="epoca__cab hrev">
+              <span class="epoca__num" aria-hidden="true">III</span>
+              <h2 id="h-xvii">Siglo XVII</h2>
+              <p class="epoca__sub">Riadas, sedes e imágenes</p>
+            </header>
+
+            <div class="hecho hrev" id="e-1620">
+              <div class="fecha"><small>Década de</small><b>1620</b></div>
+              <div class="hecho__cuerpo">
+                <h3>De vuelta a la parroquia</h3>
+                <p>A comienzos de la década de 1620 la hermandad vuelve a tener su sede en la parroquia, porque el convento había quedado muy afectado por una de las múltiples riadas del Guadalquivir y de la ribera de «Güerba».</p>
+                <p>La mayoría de sus hermanos moriscos fue expulsada a Marruecos, tras el decreto de Felipe III de entre 1609 y 1614. Aun así, consta que en 1620 la hermandad celebraba sus funciones y misas en la parroquia.</p>
+              </div>
+            </div>
+
+            <div class="hecho hrev" id="e-1626">
+              <div class="fecha"><small>Año</small><b>1626</b></div>
+              <div class="hecho__cuerpo">
+                <h3>La riada que arruinó el convento</h3>
+                <p>La de 1626 fue tan dañina que dio al traste con todo el conjunto de edificios conventuales y hubo que reconstruirlo. Una vez rehabilitado, la hermandad volvió a tener allí su sede.</p>
+              </div>
+            </div>
+
+            <div class="hecho hrev" id="e-xvii-res">
+              <div class="fecha"><small>Primera mitad del</small><b>s. XVII</b></div>
+              <div class="hecho__cuerpo">
+                <h3>Llega el Señor Resucitado</h3>
+                <p>En la primera mitad del siglo la hermandad incorpora la imagen del Señor Resucitado. En la iglesia del convento franciscano estaba en el mismo retablo que las demás imágenes: la Virgen de la Soledad y, después, el Cristo Yacente.</p>
+                <div class="figuras">
+                  <figure class="tile figura">
+<img src="/img/resucitado.webp" width="600" height="800" alt="Santísimo Cristo Resucitado" loading="lazy" decoding="async" draggable="false">
+<figcaption class="tile__pie"><span class="tile__nombre">Santísimo Cristo Resucitado</span></figcaption>
+</figure>
+                </div>
+              </div>
+            </div>
+
+            <div class="hecho hecho--autor hrev" id="e-xvii-fin">
+              <div class="fecha"><small>Finales del</small><b>s. XVII</b></div>
+              <div class="hecho__cuerpo">
+                <h3>El Santo Entierro entra en el título <span class="sello sello--autor">Según César</span></h3>
+                <p>Hacia finales de siglo debió de incorporar a su titulación el Santo Entierro de Cristo, porque a comienzos del siglo XVIII ya aparece así titulada. En cambio, perdió el título fundacional del Espíritu Santo.</p>
+                <div class="figuras">
+<figure class="tile figura">
+<img src="/img/yacente.webp" width="600" height="800" alt="Santísimo Cristo Yacente" loading="lazy" decoding="async" draggable="false">
+<figcaption class="tile__pie"><span class="tile__nombre">Santísimo Cristo Yacente</span></figcaption>
+</figure>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- IV · SIGLO XVIII -->
+          <section class="epoca" id="xviii" aria-labelledby="h-xviii">
+            <header class="epoca__cab hrev">
+              <span class="epoca__num" aria-hidden="true">IV</span>
+              <h2 id="h-xviii">Siglo XVIII</h2>
+              <p class="epoca__sub">Reglas, entierros y viñas</p>
+            </header>
+
+            <div class="hecho hecho--doc hrev" id="e-1761">
+              <div class="fecha"><small>Año</small><b>1761</b></div>
+              <div class="hecho__cuerpo">
+                <h3>Nuevas Reglas <span class="sello sello--doc">Documento</span></h3>
+                <p>La hermandad redacta nuevas Reglas para su gobierno. Había perdido las que tuvo en el siglo XVI y venía usando las de la hermandad de la Vera Cruz, con la que compartía sede en el convento franciscano. La Vera Cruz se había mudado a ese convento a comienzos del siglo XVII, también desde la parroquia.</p>
+              </div>
+            </div>
+
+            <div class="hecho hrev" id="e-xviii-ent">
+              <div class="fecha"><small>Finales del</small><b>s. XVIII</b></div>
+              <div class="hecho__cuerpo">
+                <h3>El entierro de los hermanos</h3>
+                <p>Empieza la costumbre de costear el entierro a los hermanos y a las hermanas. Se mantuvo hasta el primer tercio del siglo XIX.</p>
+              </div>
+            </div>
+
+            <div class="hecho hrev" id="e-xviii-tovar">
+              <div class="fecha"><small>Siglo de las luces</small><b>s. XVIII</b></div>
+              <div class="hecho__cuerpo">
+                <h3>Las hazas del Tovar</h3>
+                <p>La hermandad disfrutó de dos hazas de tierra en el pago del Tovar, donde estaban la mayoría de las viñas del pueblo. Solían alquilarse, y el dinero de la renta se aplicaba a los gastos de las procesiones de la tarde del Viernes Santo y de la tarde del Domingo de Resurrección.</p>
+              </div>
+            </div>
+          </section>
+
+          <!-- V · SIGLO XIX -->
+          <section class="epoca" id="xix" aria-labelledby="h-xix">
+            <header class="epoca__cab hrev">
+              <span class="epoca__num" aria-hidden="true">V</span>
+              <h2 id="h-xix">Siglo XIX</h2>
+              <p class="epoca__sub">De la francesada a la parroquia</p>
+            </header>
+
+            <div class="hecho hecho--autor hrev" id="e-xix-fra">
+              <div class="fecha"><small>Principios del</small><b>s. XIX</b></div>
+              <div class="hecho__cuerpo">
+                <h3>La francesada <span class="sello sello--autor">Según César</span></h3>
+                <p>La vida de la hermandad en el siglo XIX empieza con la francesada. No hay referencias directas de cómo le afectó la invasión, pero nuestro hermano y historiador César Gutiérrez Moya lo deduce de forma indirecta: desde ese momento casi desaparecen los entierros que la hermandad costeaba a los cofrades, relativamente frecuentes en el último tercio del siglo anterior.</p>
+                <p>El convento fue ocupado por las tropas francesas y convertido en cuartel, como ocurrió en tantos otros lugares de Andalucía.</p>
+              </div>
+            </div>
+
+            <div class="hecho hrev" id="e-xix-val">
+              <div class="fecha"><small>Principios del</small><b>s. XIX</b></div>
+              <div class="hecho__cuerpo">
+                <h3>Un solo benefactor</h3>
+                <p>Las funciones del Descendimiento y de la Resurrección, y las salidas procesionales de las tardes del Viernes Santo y del Domingo de Resurrección, pasaron a ser costeadas durante algunos años por don Pedro López de Valladares, mayordomo de la fábrica parroquial y hermano de la hermandad.</p>
+                <p>De ello deduce César que la cuota anual de los hermanos, su principal fuente de ingresos, debió de quedar reducida a muy poco, ya que una sola persona se hacía cargo de los principales gastos.</p>
+              </div>
+            </div>
+
+            <div class="hecho hrev" id="e-1830">
+              <div class="fecha"><small>Década de</small><b>1830</b></div>
+              <div class="hecho__cuerpo">
+                <h3>Una hermandad mixta</h3>
+                <p>Aun así, el cura párroco la cita, junto con la del Santísimo Sacramento, como las únicas hermandades existentes en el pueblo. Durante este siglo era, además, una hermandad mixta: agrupaba tanto a hombres como a mujeres, igual que la del Santísimo Sacramento.</p>
+              </div>
+            </div>
+
+            <div class="hecho hecho--doc hrev" id="e-1840">
+              <div class="fecha"><small>Década de</small><b>1840</b></div>
+              <div class="hecho__cuerpo">
+                <h3>Nuevas reglas del párroco <span class="sello sello--doc">Documento</span></h3>
+                <p>El cura párroco, don José Sánchez González, redacta nuevas reglas para la hermandad. En ellas se recogen las dos salidas procesionales —Viernes Santo y Domingo de Resurrección— y las funciones del Descendimiento, previa a la salida del Viernes Santo, y de la Resurrección, en la mañana de ese domingo.</p>
+                <p>En la primera salida desfilan la imagen del Santo Sepulcro y la Virgen de la Soledad; en la segunda vuelve a salir la Virgen, esta vez acompañada del Señor Resucitado.</p>
+              </div>
+            </div>
+
+            <div class="hecho hecho--doc hrev" id="e-1849">
+              <div class="fecha"><small>Año</small><b>1849</b></div>
+              <div class="hecho__cuerpo">
+                <h3>Sevilla pide la imagen de la Soledad <span class="sello sello--doc">Documento</span></h3>
+                <p>La fama de la imagen llegó a Sevilla. La recién creada hermandad de la Soledad de San Buenaventura buscaba una Virgen a la que dar culto, porque carecía de ella. Al saber que en el convento de La Algaba había una con el mismo título, pidió al arzobispado la cesión de la imagen algabeña.</p>
+                <p>Los cofrades sevillanos se apoyaban en la ruina del convento de San Francisco de los Ángeles. El cura del pueblo rebatió el argumento probando su solidez: se le habían colocado tres cadenas para reforzar su seguridad, según el informe de un arquitecto. El cura interino de la parroquia informó en contra de la cesión, porque la imagen recibía culto del pueblo y de su hermandad.</p>
+                <ol class="pasos">
+                  <li><time>23 de abril de 1849</time><span>Fecha de la solicitud de la hermandad sevillana.</span></li>
+                  <li><time>2 de mayo de 1849</time><span>Respuesta del cura interino, Pedro Blanco.</span></li>
+                </ol>
+              </div>
+            </div>
+
+            <div class="hecho hecho--doc hrev" id="e-1854">
+              <div class="fecha"><small>7 de diciembre de</small><b>1854</b></div>
+              <div class="hecho__cuerpo">
+                <h3>84 hombres y 17 mujeres <span class="sello sello--doc">Documento</span></h3>
+                <div class="cifras">
+                  <p class="cifra"><b>84</b><span>hombres</span></p>
+                  <p class="cifra"><b>17</b><span>mujeres</span></p>
+                </div>
+                <p>Es lo que componía la hermandad de Nuestra Señora de la Soledad según un documento fechado el 7 de diciembre de 1854.</p>
+              </div>
+            </div>
+
+            <div class="hecho hrev" id="e-1856">
+              <div class="fecha"><small>Año</small><b>1856</b></div>
+              <div class="hecho__cuerpo">
+                <h3>Traslado a la parroquia</h3>
+                <p>Hasta 1856 la hermandad tiene su sede en el convento de San Francisco de los Ángeles. Ese año se traslada a la parroquia a causa de la segunda gran desamortización del siglo XIX, la de Pascual Madoz.</p>
+                <p>El convento llevaba sin vida monástica desde la desamortización anterior, la de 1835, siendo ministro Mendizábal. Aun así, la hermandad había seguido con el culto en la iglesia conventual, celebrando allí sus funciones y saliendo en procesión hasta la parroquia en las tardes del Viernes Santo y del Domingo de Resurrección.</p>
+                <p>Ya en el templo parroquial, se instala en un retablo bajo la tribuna del órgano, a los pies de la nave del Evangelio.</p>
+              </div>
+            </div>
+          </section>
+
+          <!-- VI · SIGLO XX -->
+          <section class="epoca" id="xx" aria-labelledby="h-xx">
+            <header class="epoca__cab hrev">
+              <span class="epoca__num" aria-hidden="true">VI</span>
+              <h2 id="h-xx">Siglo XX</h2>
+              <p class="epoca__sub">La capilla y el resurgir</p>
+            </header>
+
+            <div class="hecho hrev" id="e-1947">
+              <div class="fecha"><small>En torno a</small><b>1947</b></div>
+              <div class="hecho__cuerpo">
+                <h3>La capilla</h3>
+                <p>En ese lugar construye más tarde su capilla e instala dentro el mismo retablo, donde sitúa las imágenes del Santo Entierro, de Nuestra Señora de la Soledad y del Santísimo Cristo Resucitado.</p>
+                <p>La capilla se levantó donde antes estaba el corral de la parroquia. Para ello hubo que sacrificar el ático del retablo, que no cabía en el nuevo espacio: su altura está limitada por la casa del párroco, situada encima.</p>
+              </div>
+            </div>
+
+            <div class="hecho hrev" id="e-1970">
+              <div class="fecha"><small>Desde la década de</small><b>1970</b></div>
+              <div class="hecho__cuerpo">
+                <h3>El resurgir de la hermandad</h3>
+                <p>Desde comienzos de la década de 1970 y hasta casi nuestros días, la vida de la hermandad resurge a todos los niveles.</p>
+                <div class="tres">
+                  <div class="tres__col">
+                    <h4>Cultos</h4>
+                    <ul>
+                      <li>Se recuperan o se amplían los cultos.</li>
+                      <li>Del Quinario se pasa al Septenario, como en el siglo XIX.</li>
+                      <li>Vuelve la Función del Descendimiento.</li>
+                      <li>Se amplía el besamanos.</li>
+                      <li>Se otorga carta de hermandad con la orden franciscana.</li>
+                    </ul>
+                  </div>
+                  <div class="tres__col">
+                    <h4>Patrimonio</h4>
+                    <ul>
+                      <li>Se renuevan enseres, respiraderos, mantos, palio, candelería y faldones.</li>
+                      <li>Nuevo paso completo del Santo Entierro.</li>
+                      <li>Se enriquece el paso del Señor Resucitado.</li>
+                    </ul>
+                  </div>
+                  <div class="tres__col">
+                    <h4>Casa y capilla</h4>
+                    <ul>
+                      <li>Compra de la casa de hermandad.</li>
+                      <li>Construcción de la capilla propia en el mismo recinto.</li>
+                    </ul>
+                  </div>
+                </div>
+                <p>En estos logros se aúnan importantes artistas, entre ellos Antonio Santos, Fernández y Enríquez, Guzmán Bejarano, Miguel Ángel Pérez, Charo Bernardino, Villarreal, Enrique Gutiérrez, Pedro Manzano, Franco-Ortega, Bernet y Uribe, y muchos más.</p>
+              </div>
+            </div>
+          </section>
+
+          <!-- VII · HOY -->
+          <section class="epoca" id="hoy" aria-labelledby="h-hoy">
+            <header class="epoca__cab hrev">
+              <span class="epoca__num" aria-hidden="true">VII</span>
+              <h2 id="h-hoy">Hoy</h2>
+              <p class="epoca__sub">Salidas y cultos</p>
+            </header>
+
+            <div class="hecho hrev" id="e-hoy">
+              <div class="fecha"><small>Según el artículo de</small><b>2021</b></div>
+              <div class="hecho__cuerpo">
+                <h3>Desde la parroquia</h3>
+                <p>La hermandad sigue haciendo sus dos salidas procesionales, en la tarde del Viernes Santo y en la del Domingo de Resurrección, y sus cultos correspondientes:</p>
+                <dl class="cultos">
+                  <div><dt>Noviembre</dt><dd>Triduo al Santo Entierro de Cristo</dd></div>
+                  <div><dt>Cuaresma</dt><dd>Besapiés</dd></div>
+                  <div><dt>Viernes de Dolores</dt><dd>Función del Descendimiento</dd></div>
+                  <div><dt>Viernes Santo</dt><dd>Salida procesional, por la tarde</dd></div>
+                  <div><dt>Domingo de Resurrección</dt><dd>Función a nuestro Señor Resucitado, por la mañana, y salida procesional por la tarde</dd></div>
+                  <div><dt>Semana siguiente</dt><dd>Besapiés</dd></div>
+                  <div><dt>Otros cultos</dt><dd>Solemne Septenario a Nuestra Señora de la Soledad y los dos besamanos</dd></div>
+                </dl>
+                <p class="cierre">César la describe como una hermandad repleta de historias y vivencias, reflejo fiel del pueblo en el que está erigida: La Algaba.</p>
+              </div>
+            </div>
+          </section>
+
+          <!-- FUENTES -->
+          <section class="fuentes hrev" id="fuentes" aria-labelledby="h-fuentes">
+            <h2 id="h-fuentes">Fuentes</h2>
+            <p>Esta página recoge, con la autorización y el cariño de nuestro hermano <strong>César Gutiérrez Moya</strong>, el fruto de su estudio de la historia de la Hermandad. César es licenciado en Geografía e Historia, secciones de Historia e Historia del Arte, y autor del texto y de las fotografías de dos artículos publicados en <i>Miriam</i>, revista mariana universal, año LXIX, n.º 432, noviembre-diciembre de 2021:</p>
+            <p class="cita">«La Hermandad del Santo Entierro de Cristo, Nuestra Señora de la Soledad, Resurrección Gloriosa y San Francisco de Asís, de La Algaba», págs. 215-222.</p>
+            <p class="cita">«Nuestra Señora de la Soledad. La Algaba», a partir de la pág. 225.</p>
+            <h3 class="fuentes__sub">Archivos consultados por César</h3>
+            <ul class="fuentes__lista">
+              <li>Archivo General del Arzobispado.</li>
+              <li>Archivo Parroquial de La Algaba: Libros de Fábrica, «Libro Protocolo de los bienes de esta iglesia» y «Libro de memorias de misas a cargo de esta fábrica».</li>
+              <li>Archivo Provincial de Sevilla, Sección de Protocolos Notariales de La Algaba.</li>
+              <li>Archivo de la Hermandad de la Soledad.</li>
+            </ul>
+            <h3 class="fuentes__sub">Cómo leer las etiquetas</h3>
+            <p>A lo largo de la página, algunos hechos llevan una etiqueta que indica en qué se apoyan:</p>
+            <ul class="guia-sellos" aria-label="Cómo leer las etiquetas">
+              <li><span class="sello sello--doc">Documento</span> consta en escritos de la época.</li>
+              <li><span class="sello sello--trad">Tradición</span> es un relato transmitido sin pruebas escritas.</li>
+              <li><span class="sello sello--autor">Según César</span> es una deducción de nuestro hermano y historiador César, a partir de los datos conocidos.</li>
+            </ul>
+            <p>Los hechos sin etiqueta se recogen tal como los cuenta César en sus artículos.</p>
+          </section>
+
+          <a class="volver" href="/">← Volver al inicio</a>
+        </div>
+      </div>
     </article>
   </main>
 

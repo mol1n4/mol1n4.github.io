@@ -1,0 +1,42 @@
+/* ===== Sagrados Titulares ===== */
+.titular { margin: 0 0 clamp(44px, 7vw, 72px); scroll-margin-top: calc(var(--barra) + 20px); }
+.titular h2 { text-align: center; }
+.titular h3 { margin: 38px 0 14px; font-family: var(--versal); font-weight: 500; font-size: 1.3rem; letter-spacing: .08em; color: var(--marfil); }
+.titular__lede { text-align: center; font-style: italic; font-size: 1.3rem !important; }
+.ficha { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 28px; align-items: start; margin: 26px 0 6px; }
+.ficha__datos { margin: 0; }
+.ficha__datos div { display: grid; grid-template-columns: 8.2rem minmax(0, 1fr); gap: 14px; padding: 11px 0; border-top: 1px solid var(--linea); }
+.ficha__datos div:last-child { border-bottom: 1px solid var(--linea); }
+.ficha__datos dt { font-family: var(--versal); font-weight: 500; font-size: .95rem; letter-spacing: .1em; text-transform: uppercase; color: var(--oro-texto); line-height: 1.6; }
+.ficha__datos dd { margin: 0; font-size: 1.12rem; line-height: 1.5; color: #CBC7BC; }
+.ficha__img .tile__nombre { white-space: normal; line-height: 1.3; }
+.ficha__img img, .ficha__img:hover img { transform: none; transition: none; }
+.pagina .cultos { margin: 0 0 16px; }
+.cultos div { display: grid; grid-template-columns: 11.5rem minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid var(--linea); }
+.cultos div:last-child { border-bottom: 1px solid var(--linea); }
+.cultos dt { font-family: var(--versal); font-weight: 500; letter-spacing: .06em; color: var(--oro-texto); font-size: 1.05rem; line-height: 1.5; }
+.cultos dd { margin: 0; font-size: 1.12rem; line-height: 1.5; color: #CBC7BC; }
+.pasos { margin: 18px 0 0; padding: 0; list-style: none; }
+.pasos li { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: 16px; margin: 0; padding: 14px 0; border-top: 1px solid var(--linea); font-size: 1.12rem; line-height: 1.6; color: #CBC7BC; }
+.pasos li:last-child { border-bottom: 1px solid var(--linea); }
+.pasos time { font-family: var(--versal); font-weight: 500; letter-spacing: .08em; color: var(--oro-texto); }
+.fuentes { padding-top: 30px; border-top: 1px solid var(--linea); scroll-margin-top: calc(var(--barra) + 20px); }
+.fuentes h2 { margin: 0 0 14px; font-family: var(--versal); font-weight: 500; font-size: 1.35rem; letter-spacing: .06em; text-align: left; }
+.fuentes p { color: var(--gris); font-size: 1.12rem; }
+.fuentes .cita { padding-left: 16px; border-left: 1px solid var(--oro); color: #CBC7BC; }
+.fuentes__sub { margin: 26px 0 10px; font-family: var(--versal); font-weight: 500; font-size: 1.08rem; letter-spacing: .08em; color: var(--marfil); }
+.fuentes__lista { margin: 0 0 12px; padding-left: 1.2em; font-size: 1.12rem; line-height: 1.6; color: var(--gris); }
+.fuentes__lista li { margin-bottom: 6px; font-size: 1.12rem; color: var(--gris); }
+@media (max-width: 720px) {
+  .ficha { grid-template-columns: minmax(0, 1fr); }
+  .ficha__img { width: 230px; margin: 0 auto; }
+  .ficha__datos div, .cultos div, .pasos li { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+}
+
+.proximos__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(14px, 3vw, 28px); max-width: 600px; margin: 22px auto 0; }
+.proximo .tile__nombre { white-space: normal; line-height: 1.3; }
+.proximo img { filter: saturate(.75) brightness(.8); transform: none; transition: none; }
+.proximo:hover img { transform: none; }
+.proximo .tile__pie { display: grid; gap: 6px; padding-bottom: 16px; }
+.tile__estado { font-family: var(--versal); font-size: .72rem; letter-spacing: .2em; text-transform: uppercase; color: var(--oro-texto); }
+.proximos__nota { margin: 22px auto 0 !important; max-width: 480px; text-align: center; font-style: italic; color: var(--gris) !important; }

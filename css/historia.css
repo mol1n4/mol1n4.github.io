@@ -1,0 +1,187 @@
+/* ===== Historia ===== */
+.historia { max-width: 1140px; margin: 0 auto; padding: clamp(24px, 4vw, 48px) 22px clamp(56px, 8vw, 96px); }
+.historia h1 {
+  margin: 0 0 22px; padding-left: .2em; text-align: center;
+  font-family: var(--titulo); font-weight: 500; font-size: clamp(1.25rem, 3.4vw, 1.7rem);
+  letter-spacing: .2em; text-transform: uppercase;
+}
+.historia__cab { max-width: 900px; margin: 0 auto; text-align: center; }
+.lede { max-width: 720px; margin: 0 auto 26px; font-style: italic; font-size: clamp(1.25rem, 2.6vw, 1.5rem); line-height: 1.6; text-wrap: balance; }
+.guia-sellos { display: grid; gap: 12px; margin: 0 0 16px; padding: 0; list-style: none; }
+.guia-sellos li { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; font-size: 1rem; line-height: 1.3; color: var(--gris); }
+
+/* Sellos: documento / tradición / según el autor */
+.sello {
+  display: inline-block; vertical-align: middle; margin-left: .7em; padding: 2px 9px 1px;
+  font-family: var(--versal); font-weight: 500; font-size: .82rem; line-height: 1.5;
+  letter-spacing: .14em; text-transform: uppercase; white-space: nowrap;
+  border: 1px solid currentColor;
+}
+.guia-sellos .sello { margin-left: 0; }
+.sello--doc { color: var(--oro-texto); }
+.sello--trad { color: var(--oro-texto); border-style: dashed; }
+.sello--autor { color: var(--gris); border-style: dotted; }
+
+/* Cronología: línea fina y discreta */
+.crono { max-width: 880px; margin: clamp(30px, 5vw, 48px) auto clamp(40px, 6vw, 64px); }
+.crono__cab { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 0 0 6px; }
+.crono__tit { margin: 0; font-family: var(--versal); font-weight: 500; font-size: .95rem; letter-spacing: .24em; text-transform: uppercase; color: var(--gris-suave); }
+.crono__ctl { display: flex; gap: 2px; }
+.crono__btn {
+  display: grid; place-items: center; width: 40px; height: 40px; padding: 0;
+  background: none; color: var(--gris); border: 0; cursor: pointer;
+  transition: color .3s ease, opacity .3s ease; -webkit-tap-highlight-color: transparent;
+}
+.crono__btn svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.3; stroke-linecap: round; stroke-linejoin: round; }
+.crono__btn:hover:not(:disabled), .crono__btn:focus-visible { color: var(--oro-texto); }
+.crono__btn:disabled { opacity: .25; cursor: default; }
+.crono__lista {
+  display: flex; margin: 0; padding: 0 0 10px; list-style: none;
+  overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x proximity; scrollbar-width: none;
+  -webkit-mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 56px), transparent 100%);
+  mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 56px), transparent 100%);
+}
+.crono__lista::-webkit-scrollbar { display: none; }
+.crono__item { flex: 0 0 auto; width: 136px; min-width: 0; scroll-snap-align: start; }
+.crono__item a {
+  position: relative; display: block; height: 100%; padding: 18px 14px 2px 0;
+  border-top: 1px solid var(--linea); text-decoration: none; color: inherit;
+}
+.crono__item a::before {
+  content: ""; position: absolute; top: -3px; left: 0; width: 5px; height: 5px; border-radius: 50%;
+  background: var(--oro); transition: transform .3s ease, background .3s ease;
+}
+.crono__item a:hover::before, .crono__item a:focus-visible::before { background: var(--oro-texto); transform: scale(1.7); }
+.crono__anio { display: block; font-family: var(--titulo); font-weight: 400; font-size: 1.08rem; line-height: 1.2; letter-spacing: .04em; color: var(--oro-texto); }
+.crono__anio small { display: block; margin-bottom: 2px; font-family: var(--versal); font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--gris-suave); }
+.crono__txt { display: block; margin-top: 5px; font-size: 1rem; line-height: 1.3; color: var(--gris); transition: color .3s ease; }
+.crono__item a:hover .crono__txt, .crono__item a:focus-visible .crono__txt { color: var(--marfil); }
+
+.historia__textos { max-width: 760px; margin: 0 auto; }
+.epoca { margin-bottom: clamp(56px, 8vw, 96px); scroll-margin-top: calc(var(--barra) + 24px); }
+.epoca__cab { margin: 0 0 clamp(28px, 4vw, 44px); }
+.epoca__num {
+  display: block; margin-left: -.04em; font-family: var(--titulo); font-size: clamp(3.4rem, 10vw, 6rem); line-height: .95; letter-spacing: .02em;
+  color: transparent; -webkit-text-stroke: 1px rgba(179, 155, 94, .4); user-select: none;
+}
+.epoca h2 { margin: 8px 0 4px; font-family: var(--titulo); font-weight: 500; font-size: clamp(1.3rem, 3.2vw, 1.85rem); letter-spacing: .16em; text-transform: uppercase; }
+.epoca__sub { margin: 0; font-style: italic; font-size: 1.25rem; color: var(--gris); }
+.epoca__cab::after { content: ""; display: block; width: 64px; height: 1px; margin-top: 20px; background: var(--oro); }
+
+/* Hechos */
+.hecho {
+  position: relative; display: grid; grid-template-columns: 124px minmax(0, 1fr); column-gap: 46px;
+  padding-bottom: 40px; scroll-margin-top: calc(var(--barra) + 24px);
+}
+.hecho::before { content: ""; position: absolute; left: 146px; top: 1rem; bottom: -1rem; width: 1px; background: var(--linea); }
+.epoca .hecho:last-of-type::before { display: none; }
+.hecho::after {
+  content: ""; position: absolute; left: 141px; top: .6rem; width: 11px; height: 11px; border-radius: 50%;
+  background: var(--fondo); border: 1px solid var(--oro); box-shadow: 0 0 0 5px var(--fondo);
+  transition: box-shadow .5s ease;
+}
+.hecho--doc::after { background: var(--oro); }
+.hecho--autor::after { border-color: var(--gris); }
+.hecho--trad::before { background: repeating-linear-gradient(to bottom, var(--oro) 0 4px, transparent 4px 9px); opacity: .6; }
+.hecho.resalta::after { box-shadow: 0 0 0 5px var(--fondo), 0 0 0 7px var(--oro-texto); }
+.hecho h3 { transition: color .5s ease; }
+.hecho.resalta h3 { color: var(--oro-texto); }
+
+.fecha { text-align: right; line-height: 1.1; }
+.fecha small { display: block; margin-bottom: 5px; font-family: var(--versal); font-weight: 500; font-size: .95rem; letter-spacing: .12em; text-transform: uppercase; line-height: 1.25; color: var(--gris); }
+.fecha b { display: block; font-family: var(--titulo); font-weight: 500; font-size: clamp(1.4rem, 2.4vw, 1.85rem); letter-spacing: .03em; color: var(--oro-texto); }
+
+.hecho__cuerpo { min-width: 0; }
+.hecho h3 { margin: 0 0 12px; font-family: var(--versal); font-weight: 500; font-size: clamp(1.3rem, 2.4vw, 1.55rem); letter-spacing: .05em; line-height: 1.3; }
+.hecho p { margin: 0 0 14px; font-size: 1.22rem; line-height: 1.75; color: #CBC7BC; }
+.hecho p:last-child { margin-bottom: 0; }
+.hecho strong { color: var(--marfil); font-weight: 600; }
+
+/* Leyenda + figuras */
+.leyenda {
+  display: grid; grid-template-columns: minmax(0, 1fr) 216px; gap: 28px; align-items: start;
+  margin-top: 6px; padding: 22px 24px; border: 1px dashed rgba(154, 130, 74, .55); background: rgba(179, 155, 94, .04);
+}
+.leyenda p { font-style: italic; }
+.figura .tile__nombre { white-space: normal; line-height: 1.3; }
+.figura { margin: 0; }
+.figura img, .figura:hover img { transform: none; transition: none; }
+.figuras { display: grid; grid-template-columns: repeat(2, minmax(0, 190px)); gap: 20px; margin-top: 22px; }
+
+/* Notas desplegables */
+.nota { margin: 16px 0 0; padding: 0 0 0 16px; border-left: 1px solid var(--oro); }
+.nota summary {
+  display: flex; align-items: center; gap: 10px; min-height: 44px; cursor: pointer; list-style: none;
+  font-family: var(--versal); font-weight: 500; font-size: 1.05rem; letter-spacing: .12em; text-transform: uppercase; color: var(--oro-texto);
+  -webkit-tap-highlight-color: transparent;
+}
+.nota summary::-webkit-details-marker { display: none; }
+.nota summary::before { content: "+"; width: 1em; text-align: center; font-family: var(--titulo); }
+.nota[open] summary::before { content: "–"; }
+.nota p { margin-top: 2px; font-size: 1.14rem; }
+
+/* Cifras */
+.cifras { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; margin: 6px 0 18px; }
+.hecho .cifra { margin: 0; padding: 16px 18px 14px; border: 1px solid var(--linea); line-height: 1.2; }
+.cifra b { display: block; font-family: var(--titulo); font-weight: 500; font-size: clamp(1.5rem, 3vw, 2rem); color: var(--oro-texto); line-height: 1.1; }
+.cifra span { display: block; margin-top: 8px; font-size: 1.06rem; line-height: 1.35; color: var(--gris); }
+
+/* Pasos (1849) */
+.pasos { margin: 18px 0 0; padding: 0; list-style: none; }
+.pasos li { display: grid; grid-template-columns: 11.5rem minmax(0, 1fr); gap: 16px; margin: 0; padding: 12px 0; border-top: 1px solid var(--linea); font-size: 1.12rem; line-height: 1.5; color: #CBC7BC; }
+.pasos time { font-family: var(--versal); font-weight: 500; letter-spacing: .08em; color: var(--oro-texto); }
+
+/* Resurgir (tres columnas) */
+.tres { display: grid; grid-template-columns: repeat(auto-fit, minmax(176px, 1fr)); gap: 14px; margin: 8px 0 18px; }
+.tres__col { padding: 16px 18px 8px; border: 1px solid var(--linea); }
+.tres__col h4 { margin: 0 0 10px; font-family: var(--versal); font-weight: 500; font-size: 1.1rem; letter-spacing: .16em; text-transform: uppercase; color: var(--oro-texto); }
+.tres__col ul { margin: 0; padding: 0; list-style: none; }
+.tres__col li { position: relative; margin: 0 0 10px; padding-left: 14px; font-size: 1.08rem; line-height: 1.45; color: #CBC7BC; }
+.tres__col li::before { content: ""; position: absolute; left: 0; top: .72em; width: 6px; height: 1px; background: var(--oro); }
+
+/* Cultos */
+.cultos { margin: 18px 0 20px; }
+.cultos div { display: grid; grid-template-columns: 11.5rem minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid var(--linea); }
+.cultos div:last-child { border-bottom: 1px solid var(--linea); }
+.cultos dt { font-family: var(--versal); font-weight: 500; font-size: 1.05rem; letter-spacing: .1em; text-transform: uppercase; color: var(--oro-texto); }
+.cultos dd { margin: 0; font-size: 1.16rem; line-height: 1.5; color: #CBC7BC; }
+.hecho .cierre { font-style: italic; color: var(--marfil); }
+
+/* Fuentes */
+.fuentes { padding-top: 30px; border-top: 1px solid var(--linea); scroll-margin-top: calc(var(--barra) + 24px); }
+.fuentes h2 { margin: 0 0 14px; font-family: var(--versal); font-weight: 500; font-size: 1.35rem; letter-spacing: .06em; }
+.fuentes p { margin: 0 0 12px; font-size: 1.12rem; line-height: 1.65; color: var(--gris); }
+.fuentes strong { color: var(--marfil); font-weight: 600; }
+.fuentes .cita { padding-left: 16px; border-left: 1px solid var(--oro); color: #CBC7BC; }
+
+/* Aparición al desplazarse */
+html.js .hrev { opacity: 0; transform: translateY(16px); transition: opacity .9s ease, transform .9s cubic-bezier(.2, .6, .2, 1); }
+html.js .hrev.hvisto { opacity: 1; transform: none; }
+
+@media (max-width: 980px) {
+  .epoca, .hecho, .fuentes { scroll-margin-top: calc(var(--barra) + 64px); }
+}
+
+@media (max-width: 720px) {
+  .hecho { grid-template-columns: minmax(0, 1fr); padding-left: 26px; padding-bottom: 34px; }
+  .hecho::before { left: 5px; top: .95rem; }
+  .hecho::after { left: 0; top: .55rem; }
+  .fecha { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; margin-bottom: 8px; text-align: left; }
+  .fecha small { margin: 0; }
+  .leyenda { grid-template-columns: minmax(0, 1fr); padding: 18px 18px 20px; }
+  .leyenda .figura { width: 230px; margin: 4px auto 0; }
+  .pasos li, .cultos div { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+  .figuras { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+  .hecho p { font-size: 1.2rem; }
+  .crono__ctl { display: none; }
+  .crono__item { width: 118px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.js .hrev { opacity: 1; transform: none; transition: none; }
+  .hecho::after, .hecho h3, .crono__item a::before { transition: none; }
+}
+
+.fuentes__sub { margin: 26px 0 10px; font-family: var(--versal); font-weight: 500; font-size: 1.08rem; letter-spacing: .08em; color: var(--marfil); }
+.fuentes__lista { margin: 0 0 12px; padding-left: 1.2em; font-size: 1.12rem; line-height: 1.6; color: var(--gris); }
+.fuentes__lista li { margin-bottom: 6px; }

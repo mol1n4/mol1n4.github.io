@@ -6,7 +6,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-pFnpt7PWisGe4aiibjYiFheH7JLq6PEgms+6d9dP/Yc='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Sagrados Titulares · Hermandad de la Soledad</title>
-  <meta name="description" content="Sagrados titulares de la Hermandad de la Soledad de La Algaba: Cristo Yacente, Nuestra Señora de la Soledad, Cristo Resucitado y San Francisco de Asís.">
+  <meta name="description" content="Sagrados titulares de la Hermandad de la Soledad de La Algaba: ficha de Nuestra Señora de la Soledad, con su imagen, devoción, restauraciones y vestuario.">
   <meta name="theme-color" content="#080808">
   <meta name="color-scheme" content="dark">
   <link rel="canonical" href="https://www.soledadlaalgaba.es/sagrados-titulares/">
@@ -17,7 +17,7 @@
   <meta property="og:locale" content="es_ES">
   <meta property="og:site_name" content="Hermandad de la Soledad · La Algaba">
   <meta property="og:title" content="Sagrados Titulares · Hermandad de la Soledad">
-  <meta property="og:description" content="Sagrados titulares de la Hermandad de la Soledad de La Algaba: Cristo Yacente, Nuestra Señora de la Soledad, Cristo Resucitado y San Francisco de Asís.">
+  <meta property="og:description" content="Sagrados titulares de la Hermandad de la Soledad de La Algaba: ficha de Nuestra Señora de la Soledad, con su imagen, devoción, restauraciones y vestuario.">
   <meta property="og:url" content="https://www.soledadlaalgaba.es/sagrados-titulares/">
   <meta property="og:image" content="https://www.soledadlaalgaba.es/og-image.jpg">
   <meta property="og:image:width" content="1200">
@@ -27,6 +27,7 @@
   <link rel="preload" href="/fonts/cinzel-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/estilos.css?v=20261228">
+  <link rel="stylesheet" href="/css/titulares.css?v=20270101">
   <script>(function(d){d.classList.add('js');try{if(sessionStorage.getItem('apertura'))d.classList.add('sin-apertura')}catch(e){}})(document.documentElement)</script>
   <script src="/js/app.js?v=20261228" defer></script>
 </head>
@@ -77,19 +78,98 @@
   </div>
 
   <main id="contenido">
-    <article class="pagina">
+    <article class="pagina titu" data-titulares>
       <h1>Sagrados Titulares</h1>
-      <h2>Santísimo Cristo Yacente</h2>
-      <p>Obra anónima del siglo XVII, de brazos articulados para poder representar el Descendimiento. Ha sido restaurada por Pedro Manzano.</p>
 
-      <h2>Nuestra Señora de la Soledad</h2>
-      <p>Imagen anónima de candelero, de principios del siglo XVI. En 1972 fue restaurada por Francisco Buiza, que cambió sus manos.</p>
+      <section class="titular titular--ficha" id="soledad" aria-labelledby="h-soledad">
+        <h2 id="h-soledad">Nuestra Señora de la Soledad</h2>
+        <p class="titular__lede">Virgen dolorosa de talla en madera policromada. Recibe culto en un retablo barroco de la capilla propia de la Hermandad, en la nave del Evangelio de la parroquia de Nuestra Señora de las Nieves.</p>
 
-      <h2>Santísimo Cristo Resucitado</h2>
-      <p>Obra del círculo de Martínez Montañés, de la primera mitad del siglo XVII. Fue restaurado en 1982 en el Taller Isbilia y de nuevo por Pedro Manzano, y volvió al culto el 8 de marzo de 2014.</p>
+        <div class="ficha">
+          <figure class="tile ficha__img">
+            <img src="/img/soledad.webp" width="600" height="800" alt="Nuestra Señora de la Soledad" loading="lazy" decoding="async" draggable="false">
+            <figcaption class="tile__pie"><span class="tile__nombre">Nuestra Señora de la Soledad</span></figcaption>
+          </figure>
+          <dl class="ficha__datos">
+            <div><dt>Iconografía</dt><dd>Virgen dolorosa: la soledad de María tras la muerte y sepultura de Cristo</dd></div>
+            <div><dt>Material</dt><dd>Madera de conífera, tallada y policromada</dd></div>
+            <div><dt>Medidas</dt><dd>160 × 62 × 50 cm</dd></div>
+            <div><dt>Ojos y lágrimas</dt><dd>De cristal: tres lágrimas en la mejilla derecha y dos en la izquierda</dd></div>
+            <div><dt>Pestañas y cabello</dt><dd>De pelo natural</dd></div>
+            <div><dt>Culto</dt><dd>Retablo barroco de la capilla de la Hermandad, parroquia de Nuestra Señora de las Nieves</dd></div>
+          </dl>
+        </div>
 
-      <h2>San Francisco de Asís</h2>
-      <p>Titular de la Hermandad desde el 2 de junio de 2020, aprobado en cabildo extraordinario en enero de ese año. Una insignia suya procesiona cada Viernes Santo.</p>
+        <h3>La imagen</h3>
+        <p>La mirada se dirige al frente y la boca está cerrada, con labios carnosos. El cuello no está anatomizado y la imagen presenta una acusada frontalidad, tanto en la posición de la cabeza como en la dirección de la mirada.</p>
+        <p>La mano derecha muestra los dedos algo flexionados, en ademán de sostener, y la izquierda los tiene extendidos. En la derecha se coloca, la mayor parte del año, el pañuelo con el que enjuga las lágrimas. En la salida del Domingo de Resurrección y durante la Pascua siguiente porta una flor —azahar, rosa o azucena— realizada en orfebrería de metales nobles.</p>
+        <p>Como Virgen sola, lleva en el pecho un puñal, recuerdo de la profecía del anciano Simeón al presentar al Niño en el templo. Posee varios, de ricos materiales y fruto de donaciones de sus devotos. Es una incorporación reciente a su iconografía: el primero se le colocó en 1972, cuando se le impuso la nueva corona de plata sobredorada de Antonio Santos, que también hizo el puñal, con diseño y dibujo del taller de Villarreal.</p>
+
+        <h3>Una devoción documentada desde 1565</h3>
+        <p>La Soledad es una de las imágenes titulares de la Hermandad, junto con el Santo Entierro de Cristo y el Señor Resucitado. Su culto consta de forma continuada desde la primera cita escrita, en 1565, hasta hoy; no consta ninguna desaparición de la Hermandad, aunque, como es lógico, ha conocido altibajos.</p>
+        <p>En 1586 la documentación habla de la Virgen como la Soledad de la Madre de Dios. Eso la convierte en la primera advocación mariana del pueblo, aparte de la de Santa María la Blanca o Virgen de las Nieves, cuya advocación continúa con una imagen distinta de la original. Según César, es además la más antigua de las imágenes que se conservan hoy en La Algaba.</p>
+        <p>Su devoción ha traspasado los límites del pueblo: hay azulejos con su imagen en Santiponce y Guillena, y también la recuerdan sus hermanos y devotos en Schleswig-Holstein (Alemania) y en Ecuador.</p>
+
+        <h3>Cultos</h3>
+        <dl class="cultos">
+          <div><dt>Cuaresma</dt><dd>Septenario a Nuestra Señora de la Soledad</dd></div>
+          <div><dt>Cuaresma</dt><dd>Besamanos, antes del Septenario</dd></div>
+          <div><dt>Primer fin de semana de octubre</dt><dd>Besamanos, vinculado a la festividad de San Francisco de Asís</dd></div>
+          <div><dt>Otros</dt><dd>Rezo de la corona dolorosa y traslado al paso de salida</dd></div>
+        </dl>
+        <p>Fue la primera imagen de La Algaba a la que se besó la mano, en 1927.</p>
+
+        <h3>Restauraciones</h3>
+        <p>El archivo de la Hermandad es prácticamente inexistente y no conserva documentación anterior a los años cuarenta del siglo XX. Por eso César ha recurrido al conocimiento de los mayores para completar las lagunas.</p>
+        <ol class="pasos">
+          <li><time>Década de 1920</time><span><strong>Antonio Castillo Lastrucci.</strong> Primera restauración de la que hay noticia. Hizo un nuevo candelero de ocho listones, forrado con una especie de yute o cáñamo, con preparación de estuco pintada en tonos ocres. Lo más destacable fue la colocación de ojos de cristal, para lo que abrió la cabeza y separó la mascarilla. Entonces la Virgen no tenía lágrimas.</span></li>
+          <li><time>1972</time><span><strong>Francisco Buiza.</strong> Restauración documentada. Nuevo candelero de ocho listones, forrado de tela de algodón; repolicromía del rostro y nuevo juego de manos. Se le dio algo más de altura y una leve inclinación a la altura de las caderas, de modo que el busto quedó algo más expresivo y adelantado. Según testimonios directos de miembros de la Junta de Gobierno de entonces, retiró las capas de yeso que se habían colocado en las mejillas en la restauración anterior, y la imagen recuperó sus volúmenes originales.</span></li>
+          <li><time>1985</time><span><strong>Enrique Gutiérrez Carrasquilla.</strong> Intervención puntual para resanar pequeños arañazos, sobre todo en la cabeza y el cuello. No se tocó nada de la parte visible de la imagen.</span></li>
+          <li><time>2007</time><span><strong>Pedro Manzano Beltrán</strong>, en su taller. Se sustituyó el sistema de brazos articulados y se hizo un candelero nuevo, de mayor anchura y profundidad, lo que volvió a alterar los volúmenes.</span></li>
+        </ol>
+
+        <h3>Vestuario y orfebrería</h3>
+        <p>El color predominante a lo largo del año es el de la Hermandad: saya y manto negros. Como la Virgen representa también a Nuestra Señora en los momentos gloriosos posteriores a la Resurrección, se le suele colocar manto y saya blancos.</p>
+        <dl class="cultos">
+          <div><dt>Viernes Santo</dt><dd>Manto y saya negros del taller de Fernández y Enríquez, de Brenes, y toca de sobremanto del taller de Charo Bernardino</dd></div>
+          <div><dt>Domingo de Resurrección</dt><dd>Saya bordada en los talleres de la Hermandad. Según el artículo de 2021, estaba en ejecución un manto bordado del mismo origen, siguiendo el diseño del anterior con nuevos dibujos</dd></div>
+          <div><dt>Palio</dt><dd>Bordados del taller de Charo Bernardino, con dibujo y diseño de José Manuel Elena. El faldón o caída delantera procede del taller de Francisco Franco, de Coria del Río</dd></div>
+        </dl>
+        <p>La orfebrería se ejecutó en su mayor parte en el taller de Antonio Santos. La Virgen cuenta con un amplio ajuar de vestimentas bordadas, fruto de donaciones y de la labor de los talleres de bordado de la Hermandad, y con un variado muestrario de piezas de orfebrería: coronas, puñales, rosarios, cetro, media luna y diversas joyas.</p>
+      </section>
+      <section class="titular proximos" id="otros-titulares" aria-labelledby="h-prox">
+        <h2 id="h-prox">Otros titulares</h2>
+        <div class="proximos__grid">
+          <figure class="tile proximo">
+            <img src="/img/yacente.webp" width="600" height="800" alt="Santísimo Cristo Yacente" loading="lazy" decoding="async" draggable="false">
+            <figcaption class="tile__pie"><span class="tile__nombre">Santísimo Cristo Yacente</span><span class="tile__estado">Próximamente</span></figcaption>
+          </figure>
+          <figure class="tile proximo">
+            <img src="/img/resucitado.webp" width="600" height="800" alt="Santísimo Cristo Resucitado" loading="lazy" decoding="async" draggable="false">
+            <figcaption class="tile__pie"><span class="tile__nombre">Santísimo Cristo Resucitado</span><span class="tile__estado">Próximamente</span></figcaption>
+          </figure>
+        </div>
+        <p class="proximos__nota">Estamos preparando las fichas de estas dos imágenes, con su historia y sus datos artísticos.</p>
+      </section>
+
+      <section class="titular" id="san-francisco" aria-labelledby="h-sf">
+        <h2 id="h-sf">San Francisco de Asís</h2>
+        <p>Titular de la Hermandad desde el 2 de junio de 2020, aprobado en cabildo extraordinario en enero de ese año. Una insignia suya procesiona cada Viernes Santo.</p>
+      </section>
+
+      <section class="fuentes" id="fuentes" aria-labelledby="h-fuentes">
+        <h2 id="h-fuentes">Fuentes</h2>
+        <p>La ficha de Nuestra Señora de la Soledad recoge, con la autorización y el cariño de nuestro hermano <strong>César Gutiérrez Moya</strong>, el fruto de su estudio. César es licenciado en Geografía e Historia, secciones de Historia e Historia del Arte, y autor del texto y de las fotografías del artículo:</p>
+        <p class="cita">«Nuestra Señora de la Soledad. La Algaba», en <i>Miriam</i>, revista mariana universal, año LXIX, n.º 432, noviembre-diciembre de 2021, a partir de la pág. 225.</p>
+        <h3 class="fuentes__sub">Archivos consultados por César</h3>
+        <ul class="fuentes__lista">
+          <li>Archivo General del Arzobispado.</li>
+          <li>Archivo Parroquial de La Algaba: Libros de Fábrica, «Libro Protocolo de los bienes de esta iglesia» y «Libro de memorias de misas a cargo de esta fábrica».</li>
+          <li>Archivo Provincial de Sevilla, Sección de Protocolos Notariales de La Algaba.</li>
+          <li>Archivo de la Hermandad de la Soledad.</li>
+        </ul>
+      </section>
+
       <a class="volver" href="/">← Volver al inicio</a>
     </article>
   </main>
