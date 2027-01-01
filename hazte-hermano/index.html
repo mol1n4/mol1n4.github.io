@@ -26,19 +26,19 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" href="/fonts/cinzel-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/css/estilos.css?v=20270101e">
-  <link rel="stylesheet" href="/css/idioma.css?v=20270101e">
-  <link rel="stylesheet" href="/css/alta.css?v=20270101e">
+  <link rel="stylesheet" href="/css/estilos.css?v=20270101h">
+  <link rel="stylesheet" href="/css/idioma.css?v=20270101h">
+  <link rel="stylesheet" href="/css/alta.css?v=20270101h">
   <script>(function(d){d.classList.add('js');try{if(sessionStorage.getItem('apertura'))d.classList.add('sin-apertura')}catch(e){}})(document.documentElement)</script>
-  <script src="/js/app.js?v=20270101e" defer></script>
-  <script src="/js/alta.js?v=20270101e" defer></script>
+  <script src="/js/app.js?v=20270101h" defer></script>
+  <script src="/js/alta.js?v=20270101h" defer></script>
 </head>
 <body data-pagina="hazte-hermano">
   <a class="saltar" href="#contenido">Saltar al contenido</a>
 
   <header class="barra">
     <a class="marca-movil" href="/" aria-label="Hermandad de la Soledad · Inicio">
-      <img src="/img/escudo-120.webp" alt="" width="120" height="126" loading="lazy" decoding="async">
+      <img src="/img/escudo-barra.svg" alt="" width="50" height="52" decoding="async">
       <span class="marca-movil__texto"><span class="marca-movil__1">Hermandad de la</span><span class="marca-movil__2">Soledad</span></span>
     </a>
     <div class="idioma idioma--barra" data-idioma><button class="idioma__btn" type="button" data-idioma-btn aria-haspopup="true" aria-expanded="false" aria-controls="idLista1" aria-label="Idioma: Español. Cambiar idioma"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.3" ry="10"/><path d="M2 12h20M4 7h16M4 17h16"/></svg></button><ul class="idioma__lista" id="idLista1" data-idioma-lista><li><a href="#" lang="es" hreflang="es" aria-label="Español" title="Español" aria-current="true">ES</a></li><li><a href="#" lang="en" hreflang="en" aria-label="English" title="English">EN</a></li><li><a href="#" lang="fr" hreflang="fr" aria-label="Français" title="Français">FR</a></li><li><a href="#" lang="it" hreflang="it" aria-label="Italiano" title="Italiano">IT</a></li><li><a href="#" lang="pt" hreflang="pt" aria-label="Português" title="Português">PT</a></li></ul></div>
@@ -70,8 +70,8 @@
 
   <div class="hero">
     <picture>
-      <source media="(max-width: 980px)" srcset="/img/escudo-120.webp">
-      <img class="escudo" src="/img/escudo-240.webp" width="240" height="252" alt="Escudo de la Hermandad de la Soledad de La Algaba" decoding="async">
+      <source media="(max-width: 980px)" srcset="/img/escudo-movil.svg">
+      <img class="escudo" src="/img/escudo-escritorio.webp" width="232" height="220" alt="Escudo de la Hermandad de la Soledad de La Algaba" decoding="async">
     </picture>
     <p class="titulo-web">Hermandad de la Soledad</p>
     <p class="lugar">La Algaba · Sevilla</p>
@@ -96,32 +96,34 @@
           <p class="paso-txt"><span id="pasoNombre">Paso 1 de 4</span><span id="pasoResto">menos de 5 min</span></p>
 
           <section data-paso="1" aria-labelledby="t1">
-            <h2 id="t1" class="solo-lectores" tabindex="-1">Sus datos</h2>
-            <div class="campo" data-req data-v="texto"><label for="nombre">Nombre y apellidos</label><input id="nombre" name="nombre" type="text" autocomplete="name"><p class="error" role="alert"></p></div>
+            <h2 id="t1" tabindex="-1">Tus datos personales</h2>
+            <p class="paso-lead">Empecemos por tus datos para tramitar tu solicitud de ingreso en la Hermandad.</p>
+            <div class="campo" data-req data-v="texto"><label for="nombre">Nombre y apellidos</label><input id="nombre" name="nombre" type="text" autocomplete="name" placeholder="Escribe tu nombre completo"><p class="error" role="alert"></p></div>
             <div class="fila fila--2">
               <div class="campo" data-req data-v="dni"><label for="dni">DNI o NIE</label><input id="dni" name="dni" type="text" autocomplete="off" autocapitalize="characters" maxlength="9" placeholder="12345678Z"><p class="error" role="alert"></p></div>
               <div class="campo" data-req data-v="select"><label for="genero">Género</label><select id="genero" name="genero"><option value=""></option><option>Hombre</option><option>Mujer</option></select><p class="error" role="alert"></p></div>
             </div>
             <div class="fila fila--2">
               <div class="campo" data-req data-v="fecha-nac"><label for="nac">Fecha de nacimiento</label><input id="nac" name="nacimiento" type="date" autocomplete="bday"><p class="error" role="alert"></p></div>
-              <div class="campo" data-req data-v="texto"><label for="lugarNac">Lugar de nacimiento</label><input id="lugarNac" name="lugar_nacimiento" type="text" autocomplete="off"><p class="error" role="alert"></p></div>
+              <div class="campo" data-req data-v="texto"><label for="lugarNac">Lugar de nacimiento</label><input id="lugarNac" name="lugar_nacimiento" type="text" autocomplete="off" placeholder="Localidad"><p class="error" role="alert"></p></div>
             </div>
             <div class="fila fila--2">
-              <div class="campo" data-req data-v="tel"><label for="tel">Teléfono móvil</label><input id="tel" name="telefono" type="tel" autocomplete="tel" inputmode="tel"><p class="error" role="alert"></p></div>
-              <div class="campo" data-req data-v="email"><label for="email">Correo electrónico</label><input id="email" name="email" type="email" autocomplete="email" inputmode="email"><p class="error" role="alert"></p></div>
+              <div class="campo" data-req data-v="tel"><label for="tel">Teléfono móvil</label><input id="tel" name="telefono" type="tel" autocomplete="tel" inputmode="tel" placeholder="600 000 000"><p class="error" role="alert"></p></div>
+              <div class="campo" data-req data-v="email"><label for="email">Correo electrónico</label><input id="email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="nombre@correo.com"><p class="error" role="alert"></p></div>
             </div>
+            <h3 class="subtitulo subtitulo--dom">Domicilio</h3>
             <div class="fila fila--calle">
-              <div class="campo" data-req data-v="texto"><label for="calle">Domicilio</label><input id="calle" name="domicilio" type="text" autocomplete="address-line1" placeholder="Calle o plaza"><p class="error" role="alert"></p></div>
-              <div class="campo" data-req data-v="texto"><label for="num">Nº</label><input id="num" name="numero" type="text" autocomplete="off"><p class="error" role="alert"></p></div>
-              <div class="campo"><label for="piso">Piso</label><input id="piso" name="piso" type="text" autocomplete="address-line2"></div>
+              <div class="campo" data-req data-v="texto"><label for="calle">Calle o plaza</label><input id="calle" name="domicilio" type="text" autocomplete="address-line1" placeholder="Nombre de la vía"><p class="error" role="alert"></p></div>
+              <div class="campo" data-req data-v="texto"><label for="num">Número</label><input id="num" name="numero" type="text" autocomplete="off" placeholder="N.º"><p class="error" role="alert"></p></div>
+              <div class="campo"><label for="piso">Piso</label><input id="piso" name="piso" type="text" autocomplete="address-line2" placeholder="Piso"></div>
             </div>
             <div class="fila fila--cp">
-              <div class="campo" data-req data-v="cp"><label for="cp">C.P.</label><input id="cp" name="cp" type="text" inputmode="numeric" maxlength="5" autocomplete="postal-code"><p class="error" role="alert"></p></div>
-              <div class="campo" data-req data-v="texto"><label for="pob">Población</label><input id="pob" name="poblacion" type="text" autocomplete="address-level2"><p class="error" role="alert"></p></div>
-              <div class="campo" data-req data-v="texto"><label for="prov">Provincia</label><input id="prov" name="provincia" type="text" autocomplete="address-level1"><p class="error" role="alert"></p></div>
+              <div class="campo" data-req data-v="cp"><label for="cp">C.P.</label><input id="cp" name="cp" type="text" inputmode="numeric" maxlength="5" autocomplete="postal-code" placeholder="00000"><p class="error" role="alert"></p></div>
+              <div class="campo" data-req data-v="texto"><label for="pob">Población</label><input id="pob" name="poblacion" type="text" autocomplete="address-level2" placeholder="Localidad"><p class="error" role="alert"></p></div>
+              <div class="campo" data-req data-v="texto"><label for="prov">Provincia</label><input id="prov" name="provincia" type="text" autocomplete="address-level1" placeholder="Provincia"><p class="error" role="alert"></p></div>
             </div>
             <div id="bloqueTutor" hidden>
-              <p class="aviso">Es menor de 14 años: la solicitud la firma su padre, madre o tutor.</p>
+              <p class="aviso">Eres menor de 14 años: la solicitud la firma tu padre, madre o tutor.</p>
               <div class="fila fila--2">
                 <div class="campo" data-req data-v="texto" data-tutor><label for="tutorNombre">Nombre del padre, madre o tutor</label><input id="tutorNombre" name="tutor_nombre" type="text"><p class="error" role="alert"></p></div>
                 <div class="campo" data-req data-v="dni" data-tutor><label for="tutorDni">DNI del padre, madre o tutor</label><input id="tutorDni" name="tutor_dni" type="text" maxlength="9" autocapitalize="characters"><p class="error" role="alert"></p></div>
@@ -131,7 +133,8 @@
 
           <section data-paso="2" aria-labelledby="t2" hidden>
             <h2 id="t2" tabindex="-1">Bautismo y presentación</h2>
-            <div class="campo" data-req data-v="texto"><label for="lugarBaut">Lugar de bautismo</label><input id="lugarBaut" name="lugar_bautismo" type="text"><p class="error" role="alert"></p></div>
+            <p class="paso-lead">Necesitamos la fe de bautismo y el nombre de los dos hermanos que te presentan.</p>
+            <div class="campo" data-req data-v="texto"><label for="lugarBaut">Lugar de bautismo</label><input id="lugarBaut" name="lugar_bautismo" type="text" placeholder="Localidad"><p class="error" role="alert"></p></div>
             <div class="campo" id="campoFe">
               <span class="etiqueta">Fe de bautismo</span>
               <div class="subida" id="subida">
@@ -151,28 +154,33 @@
               <label class="check check--suelto"><input type="checkbox" id="feLuego" name="fe_luego"><span>La enviaré más tarde por correo o WhatsApp (es necesaria para el alta definitiva)</span></label>
               <p class="error" role="alert"></p>
             </div>
-            <h3 class="subtitulo">Presentado por dos hermanos</h3>
+            <div class="bloque"><h3 class="subtitulo">Presentado por dos hermanos</h3>
             <div id="bloquePres">
               <div class="fila fila--2">
-                <div class="campo" data-req data-v="texto"><label for="pres1">Nombre del hermano o hermana</label><input id="pres1" name="presentador_1" type="text" autocomplete="off"><p class="error" role="alert"></p></div>
-                <div class="campo" data-req data-v="texto"><label for="pres2">Nombre del segundo</label><input id="pres2" name="presentador_2" type="text" autocomplete="off"><p class="error" role="alert"></p></div>
+                <div class="campo" data-req data-v="texto"><label for="pres1">Nombre del hermano o hermana</label><input id="pres1" name="presentador_1" type="text" autocomplete="off" placeholder="Nombre y apellidos"><p class="error" role="alert"></p></div>
+                <div class="campo" data-req data-v="texto"><label for="pres2">Nombre del segundo</label><input id="pres2" name="presentador_2" type="text" autocomplete="off" placeholder="Nombre y apellidos"><p class="error" role="alert"></p></div>
               </div>
             </div>
-            <label class="check check--suelto"><input type="checkbox" id="sinPres" name="sin_presentadores"><span>No conozco a dos hermanos: que me presenten los secretarios o mayordomos</span></label>
+            <label class="check check--suelto"><input type="checkbox" id="sinPres" name="sin_presentadores"><span>No conozco a dos hermanos: que me presenten los secretarios o mayordomos</span></label></div>
           </section>
 
           <section data-paso="3" aria-labelledby="t3" hidden>
             <h2 id="t3" tabindex="-1">Forma de pago</h2>
+            <p class="paso-lead">Cuota de inscripción y domiciliación de la cuota anual.</p>
             <p>La cuota de inscripción es de <strong data-cuota="inscripcion"></strong> e incluye la medalla corporativa. La cuota de hermano es de <strong data-cuota="anual"></strong> al año y se paga por domiciliación.</p>
+            <div class="bloque"><h3 class="subtitulo">Cuota de inscripción</h3>
             <fieldset class="campo">
-              <legend>La cuota de inscripción se paga</legend>
+              <legend class="solo-lectores">La cuota de inscripción se paga</legend>
               <label class="check"><input type="radio" name="pago_inscripcion" value="Domiciliación" checked><span>Por domiciliación, con la primera cuota</span></label>
               <label class="check"><input type="radio" name="pago_inscripcion" value="Al entregar la solicitud"><span>Al entregar la solicitud, en Secretaría</span></label>
-            </fieldset>
+            </fieldset></div>
+            <div class="bloque"><h3 class="subtitulo">Domiciliación de la cuota anual</h3>
             <div class="campo" data-req data-v="iban"><label for="iban">IBAN de la cuenta</label><input id="iban" name="iban" type="text" autocomplete="off" autocapitalize="characters" inputmode="text" placeholder="ES00 0000 0000 0000 0000 0000" maxlength="29"><p class="error" role="alert"></p></div>
             <div class="campo" data-req data-v="select"><label for="mesCargo">Mes de cargo de la cuota anual</label><select id="mesCargo" name="mes_cargo"><option value=""></option><option>Enero</option><option>Febrero</option><option>Marzo</option><option>Abril</option><option>Mayo</option><option>Junio</option><option>Julio</option><option>Agosto</option><option>Septiembre</option><option>Octubre</option><option>Noviembre</option><option>Diciembre</option></select><p class="error" role="alert"></p></div>
+            </div>
+            <div class="bloque"><h3 class="subtitulo">Titular de la cuenta</h3>
             <fieldset class="campo">
-              <legend>Titular de la cuenta</legend>
+              <legend class="solo-lectores">Titular de la cuenta</legend>
               <label class="check"><input type="radio" name="titular" value="yo" checked><span>Soy yo</span></label>
               <label class="check"><input type="radio" name="titular" value="otro"><span>Es otra persona</span></label>
             </fieldset>
@@ -191,26 +199,29 @@
                 <div class="campo" data-req data-v="texto" data-titular><label for="titProv">Provincia</label><input id="titProv" name="titular_provincia" type="text"><p class="error" role="alert"></p></div>
               </div>
             </div>
+          </div>
           </section>
 
           <section data-paso="4" aria-labelledby="t4" hidden>
-            <h2 id="t4" tabindex="-1">Revise y envíe</h2>
+            <h2 id="t4" tabindex="-1">Revisa y envía</h2>
+            <p class="paso-lead">Comprueba tus datos, firma y acepta las condiciones para enviar la solicitud.</p>
             <dl class="resumen" id="resumen"></dl>
 
             <div class="campo" id="campoFirma">
               <span class="etiqueta" id="firmaEtiqueta">Firma del solicitante</span>
-              <div class="firma"><canvas id="firma" aria-label="Espacio para firmar"></canvas><span class="firma__ph" id="firmaPh">Firme aquí con el dedo o el ratón</span></div>
+              <div class="firma"><canvas id="firma" aria-label="Espacio para firmar"></canvas><span class="firma__ph" id="firmaPh">Firma aquí con el dedo o el ratón</span></div>
               <button class="btn btn--texto" type="button" data-borrar="firma">Borrar firma</button>
               <p class="error" role="alert"></p>
             </div>
             <div class="campo" id="campoFirmaTit" hidden>
               <span class="etiqueta">Firma del titular de la cuenta</span>
-              <div class="firma"><canvas id="firmaTit" aria-label="Espacio para la firma del titular"></canvas><span class="firma__ph" id="firmaTitPh">Firme aquí con el dedo o el ratón</span></div>
+              <div class="firma"><canvas id="firmaTit" aria-label="Espacio para la firma del titular"></canvas><span class="firma__ph" id="firmaTitPh">Firma aquí con el dedo o el ratón</span></div>
               <button class="btn btn--texto" type="button" data-borrar="firmaTit">Borrar firma</button>
               <p class="error" role="alert"></p>
             </div>
 
             <p class="marcar-todo"><button class="btn btn--texto" type="button" id="marcarTodo">Marcar todas las casillas</button></p>
+            <div class="grupo-legal"><span class="etq-grupo">Necesarias para enviar</span>
             <div class="campo" data-check>
               <label class="check"><input type="checkbox" id="cCompromiso" name="compromiso"><span>Solicito ser recibido/a como hermano/a de esta Hermandad, sometiéndome a sus Reglas y Reglamentos, a las normas de su Junta de Gobierno y a la legislación canónica, reconociendo y profesando fielmente, como cristiano/a, los misterios y enseñanzas de los Santos Evangelios.</span></label>
               <p class="error" role="alert"></p>
@@ -219,10 +230,13 @@
               <label class="check"><input type="checkbox" id="cDatos" name="consentimiento_datos"><span>He sido informado/a y consiento el tratamiento de mis datos personales para la gestión de mi alta y de las comunicaciones de la Hermandad, según la <a href="/politica-de-privacidad/" target="_blank" rel="noopener">Política de Privacidad</a>.</span></label>
               <p class="error" role="alert"></p>
             </div>
+            </div>
+            <div class="grupo-legal grupo-legal--opc"><span class="etq-grupo">Autorizaciones <small>(opcionales)</small></span>
             <div class="campo">
               <label class="check"><input type="checkbox" name="publicacion_tablon"><span>Autorizo la publicación de mi nombre, apellidos, edad y antigüedad en el tablón de anuncios de la Hermandad y su uso para la organización de los cultos (opcional)</span></label>
               <label class="check"><input type="checkbox" name="com_email"><span>Quiero recibir las comunicaciones por correo electrónico</span></label>
               <label class="check"><input type="checkbox" name="com_whatsapp"><span>Quiero recibir las comunicaciones por WhatsApp</span></label>
+            </div>
             </div>
             <input class="trampa" type="text" name="web" tabindex="-1" autocomplete="off" aria-hidden="true">
           </section>
@@ -231,13 +245,13 @@
             <button class="btn btn--texto" type="button" id="btnAtras" hidden>Atrás</button>
             <button class="btn" type="button" id="btnSiguiente">Siguiente</button>
           </div>
-          <p class="error error--envio" id="errorEnvio" role="alert" hidden>No hemos podido enviar la solicitud. Inténtelo de nuevo en unos minutos o escríbanos por WhatsApp o por correo electrónico: la atenderemos igualmente.</p>
+          <p class="error error--envio" id="errorEnvio" role="alert" hidden>No hemos podido enviar la solicitud. Inténtalo de nuevo en unos minutos o escríbenos por WhatsApp o por correo electrónico: te atenderemos igualmente.</p>
         </form>
 
         <div class="gracias" id="gracias" hidden>
           <h2 tabindex="-1" id="tGracias">Solicitud enviada</h2>
           <p class="centrado" id="graciasTxt"></p>
-          <p class="ayuda centrado">Secretaría revisará su solicitud y se pondrá en contacto con usted. Si necesita algo, escríbanos a <a href="mailto:secretaria@soledadlaalgaba.es">secretaria@soledadlaalgaba.es</a>.</p>
+          <p class="ayuda centrado">Secretaría revisará tu solicitud y se pondrá en contacto contigo. Si necesitas algo, escríbenos a <a href="mailto:secretaria@soledadlaalgaba.es">secretaria@soledadlaalgaba.es</a>.</p>
           <a class="volver" href="/">← Volver al inicio</a>
         </div>
       </div>
@@ -253,6 +267,6 @@
     <p class="legal"><a href="/aviso-legal/">Aviso Legal</a> · <a href="/politica-de-privacidad/">Política de Privacidad</a></p>
   </footer>
   <div class="idioma idioma--flot" data-idioma><button class="idioma__btn" type="button" data-idioma-btn aria-haspopup="true" aria-expanded="false" aria-controls="idLista2" aria-label="Idioma: Español. Cambiar idioma"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.3" ry="10"/><path d="M2 12h20M4 7h16M4 17h16"/></svg></button><ul class="idioma__lista" id="idLista2" data-idioma-lista><li><a href="#" lang="es" hreflang="es" aria-label="Español" title="Español" aria-current="true">ES</a></li><li><a href="#" lang="en" hreflang="en" aria-label="English" title="English">EN</a></li><li><a href="#" lang="fr" hreflang="fr" aria-label="Français" title="Français">FR</a></li><li><a href="#" lang="it" hreflang="it" aria-label="Italiano" title="Italiano">IT</a></li><li><a href="#" lang="pt" hreflang="pt" aria-label="Português" title="Português">PT</a></li></ul></div>
-  <script src="/js/idioma.js?v=20270101e" defer></script>
+  <script src="/js/idioma.js?v=20270101h" defer></script>
 </body>
 </html>

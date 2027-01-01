@@ -40,12 +40,12 @@
   function mensaje(campo) {
     var el = $('input, select', campo), v = el.value.trim(), t = campo.getAttribute('data-v');
     if (!v) return 'Este dato es necesario.';
-    if (t === 'dni' && !dniOk(v)) return 'Revise el DNI o NIE: la letra no coincide.';
-    if (t === 'tel' && !telOk(v)) return 'Escriba un móvil de 9 cifras.';
-    if (t === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) return 'Revise el correo electrónico.';
+    if (t === 'dni' && !dniOk(v)) return 'Revisa el DNI o NIE: la letra no coincide.';
+    if (t === 'tel' && !telOk(v)) return 'Escribe un móvil de 9 cifras.';
+    if (t === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) return 'Revisa el correo electrónico.';
     if (t === 'cp' && !/^\d{5}$/.test(v)) return 'El código postal tiene 5 cifras.';
-    if (t === 'iban' && !ibanOk(v)) return 'Revise el IBAN: debe empezar por ES y tener 24 caracteres.';
-    if (t === 'fecha-nac') { var a = edad(v); if (v > hoy() || a === null || a > 110) return 'Revise la fecha de nacimiento.'; }
+    if (t === 'iban' && !ibanOk(v)) return 'Revisa el IBAN: debe empezar por ES y tener 24 caracteres.';
+    if (t === 'fecha-nac') { var a = edad(v); if (v > hoy() || a === null || a > 110) return 'Revisa la fecha de nacimiento.'; }
     return '';
   }
   function marcar(campo, msg) {
@@ -66,19 +66,19 @@
     if (n === 1) {
       var cf = $('#campoFe');
       if (!archivo && !$('#feLuego').checked) {
-        cf.classList.add('err'); $('.error', cf).textContent = 'Adjunte la fe de bautismo o marque que la enviará más tarde.';
+        cf.classList.add('err'); $('.error', cf).textContent = 'Adjunta la fe de bautismo o marca que la enviarás más tarde.';
         ok = false; if (!primero) primero = $('#btnArchivo');
       } else { cf.classList.remove('err'); $('.error', cf).textContent = ''; }
     }
     if (n === 3) {
-      [['campoFirma', 'firma', 'Falta su firma.'], ['campoFirmaTit', 'firmaTit', 'Falta la firma del titular.']].forEach(function (x) {
+      [['campoFirma', 'firma', 'Falta tu firma.'], ['campoFirmaTit', 'firmaTit', 'Falta la firma del titular.']].forEach(function (x) {
         var c = $('#' + x[0]); if (!visible(c)) return;
         var hay = $('#' + x[1]).parentNode.classList.contains('firmado');
         c.classList.toggle('err', !hay); $('.error', c).textContent = hay ? '' : x[2];
         if (!hay) { ok = false; if (!primero) primero = $('#' + x[1]); }
       });
       $$('.campo[data-check]', sec).forEach(function (c) {
-        var i = $('input', c), m = i.checked ? '' : 'Necesitamos que lo acepte para continuar.';
+        var i = $('input', c), m = i.checked ? '' : 'Necesitamos que lo aceptes para continuar.';
         c.classList.toggle('err', !!m); $('.error', c).textContent = m;
         if (m) { ok = false; if (!primero) primero = i; }
       });
@@ -162,7 +162,7 @@
           var r = null; try { r = JSON.parse(xhr.responseText); } catch (e) {}
           if (xhr.status === 200 && r && r.ok) {
             var nombre = val('nombre').split(' ')[0];
-            $('#graciasTxt').textContent = 'Gracias, ' + nombre + '. Hemos recibido su solicitud' + (archivo ? ' y la fe de bautismo.' : '. Recuerde enviar la fe de bautismo a Secretaría: es necesaria para el alta definitiva.');
+            $('#graciasTxt').textContent = 'Gracias, ' + nombre + '. Hemos recibido tu solicitud' + (archivo ? ' y la fe de bautismo.' : '. Recuerda enviar la fe de bautismo a Secretaría: es necesaria para el alta definitiva.');
             f.hidden = true; $('.alta__intro').hidden = true; $('#gracias').hidden = false;
             $('#alta').scrollIntoView({ block: 'start' });
             $('#tGracias').focus({ preventScroll: true });
@@ -230,7 +230,7 @@
     if (!file) return;
     var ok = /^(application\/pdf|image\/(jpeg|png|heic))$/i.test(file.type) || /\.(pdf|jpe?g|png|heic)$/i.test(file.name);
     var cf = $('#campoFe');
-    if (!ok) { cf.classList.add('err'); $('.error', cf).textContent = 'Use un PDF o una foto (JPG o PNG).'; return; }
+    if (!ok) { cf.classList.add('err'); $('.error', cf).textContent = 'Usa un PDF o una foto (JPG o PNG).'; return; }
     if (file.size > MAX_MB * 1048576) { cf.classList.add('err'); $('.error', cf).textContent = 'El archivo pesa más de ' + MAX_MB + ' MB.'; return; }
     archivo = file; cf.classList.remove('err'); $('.error', cf).textContent = '';
     $('#subidaNombre').textContent = file.name + ' · ' + (file.size > 1048576 ? (file.size / 1048576).toFixed(1) + ' MB' : Math.max(1, Math.round(file.size / 1024)) + ' KB');

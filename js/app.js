@@ -30,7 +30,7 @@
     var root = doc.documentElement, hero = $('.hero'), tiles = $('.tiles');
     if (!hero || !tiles || !hero.offsetParent) return;
     root.style.removeProperty('--g'); root.style.removeProperty('--w');
-    if (window.innerWidth > 980) return;
+    if (window.innerWidth > 760) return;
     root.style.setProperty('--g', '0px');
     var barra = ($('.barra') || {}).offsetHeight || 70, texto = hero.offsetHeight;
     var H = window.innerHeight, ancho = Math.min(360, (tiles.parentNode.clientWidth || 404) - 44);
