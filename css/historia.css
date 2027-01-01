@@ -14,7 +14,7 @@
 .sello {
   display: inline-block; vertical-align: middle; margin-left: .7em; padding: 2px 9px 1px;
   font-family: var(--versal); font-weight: 500; font-size: .82rem; line-height: 1.5;
-  letter-spacing: .14em; text-transform: uppercase; white-space: nowrap;
+  letter-spacing: .14em; text-transform: uppercase; max-width: 100%;
   border: 1px solid currentColor;
 }
 .guia-sellos .sello { margin-left: 0; }
@@ -173,6 +173,7 @@ html.js .hrev.hvisto { opacity: 1; transform: none; }
   .pasos li, .cultos div { grid-template-columns: minmax(0, 1fr); gap: 2px; }
   .figuras { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
   .hecho p { font-size: 1.2rem; }
+  .sello { letter-spacing: .08em; font-size: .78rem; }
   .crono__ctl { display: none; }
   .crono__item { width: 118px; }
 }
@@ -185,3 +186,8 @@ html.js .hrev.hvisto { opacity: 1; transform: none; }
 .fuentes__sub { margin: 26px 0 10px; font-family: var(--versal); font-weight: 500; font-size: 1.08rem; letter-spacing: .08em; color: var(--marfil); }
 .fuentes__lista { margin: 0 0 12px; padding-left: 1.2em; font-size: 1.12rem; line-height: 1.6; color: var(--gris); }
 .fuentes__lista li { margin-bottom: 6px; }
+
+.tile--ancho { aspect-ratio: 1160 / 384; }
+.tile--resu { aspect-ratio: 720 / 1153; }
+.figuras--ancho { grid-template-columns: minmax(0, 460px); }
+@media (max-width: 720px) { .figuras--ancho { grid-template-columns: minmax(0, 1fr); } }

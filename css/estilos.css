@@ -97,6 +97,8 @@ body::before {
 .nav .enlace-barra:hover, .nav .enlace-barra[aria-current="page"] { opacity: 1; border-bottom-color: var(--oro); }
 .portal-enlace { color: var(--oro-texto); }
 .portal-enlace:hover { color: var(--marfil); border-bottom-color: var(--oro); }
+.portal-enlace { gap: 12px; }
+.portal-icono { order: 2; display: block; height: 46px; width: auto; flex: none; fill: none; stroke: currentColor; stroke-width: .55; stroke-linecap: round; stroke-linejoin: round; }
 
 .marca-movil { display: none; align-items: center; gap: 12px; align-self: center; text-decoration: none; color: var(--marfil); }
 .marca-movil img { display: block; height: 46px; width: auto; aspect-ratio: 20 / 21; }
@@ -109,8 +111,7 @@ body::before {
   height: 52px; align-items: center; justify-content: center;
   color: var(--marfil); opacity: .9; -webkit-tap-highlight-color: transparent;
 }
-.casa-btn svg { height: 52px; width: auto; fill: none; stroke: currentColor; stroke-width: 1; stroke-linecap: round; stroke-linejoin: round; }
-.casa-btn svg * { vector-effect: non-scaling-stroke; }
+.casa-btn svg { height: 52px; width: auto; fill: none; stroke: currentColor; stroke-width: .55; stroke-linecap: round; stroke-linejoin: round; }
 .casa-btn:hover, .casa-btn:focus-visible { opacity: 1; color: var(--oro-texto); }
 .menu-btn {
   display: none; align-self: center; order: 2;
